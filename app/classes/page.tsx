@@ -14,13 +14,13 @@ export default function ClassesPage() {
       boarding: "540k",
       dayFull: "270,000",
       boardingFull: "540,000",
-      color: "border-t-[#ffb400]",
-      accent: "bg-[#ffb400]",
-      accentText: "text-[#ffb400]",
+      color: "border-t-[#E53935]",
+      accent: "bg-[#E53935]",
+      accentText: "text-[#E53935]",
       emoji: "🧸",
       focus: "Play-based phonics & numbers, toilet training - we help patiently, social skills sharing manners, God-fearing stories",
       curriculum: ["Phonics A-Z", "Numbers 1-20", "Colors & Shapes", "Sharing & Manners", "Hand washing", "Drawing"],
-      uniform: "Nursery 130k - 3 sets + sweater + pair of stockings",
+      uniform: "Nursery full set 170,000/= once (Cash) - 3 sets + sweater + pair of stockings",
       facility: "Colorful building blue/green/yellow/red, kid-size toilets, merry-go-round swings slide sand pit, separate gate",
       care: "Hand washing supervised always, matron care, porridge break, safe Kigulu compound",
     },
@@ -34,13 +34,13 @@ export default function ClassesPage() {
       boarding: "540k",
       dayFull: "270,000",
       boardingFull: "540,000",
-      color: "border-t-[#f55a3c]",
-      accent: "bg-[#f55a3c]",
-      accentText: "text-[#f55a3c]",
+      color: "border-t-[#E53935]",
+      accent: "bg-[#E53935]",
+      accentText: "text-[#E53935]",
       emoji: "📚",
       focus: "Early reading & writing, counting art music dance, moral stories God-fearing, confidence",
       curriculum: ["Reading 3-letter words", "Writing patterns", "Counting 1-50", "Art & Music", "Moral stories", "MDD intro"],
-      uniform: "Nursery 130k - 3 sets + sweater + pair of stockings - smart, clean, daily check",
+      uniform: "Nursery full set 170,000/= once (Cash) - 3 sets + sweater + pair of stockings - smart, clean, daily check",
       facility: "Nursery Section separate gate, merry-go-round & slide play, reading corner, charts",
       care: "Social skills & confidence building, supervised play, matron",
     },
@@ -54,13 +54,13 @@ export default function ClassesPage() {
       boarding: "540k",
       dayFull: "270,000",
       boardingFull: "540,000",
-      color: "border-t-[#8cc63f]",
-      accent: "bg-[#8cc63f]",
-      accentText: "text-[#8cc63f]",
+      color: "border-t-[#2AB7CA]",
+      accent: "bg-[#2AB7CA]",
+      accentText: "text-[#2AB7CA]",
       emoji: "🎓",
       focus: "Reading fluency & writing, P1 preparation program, numbers early science, confidence building",
       curriculum: ["Fluent reading", "Sentence writing", "Numbers 1-100", "Addition/Subtraction", "Early Science", "Graduation"],
-      uniform: "Nursery 130k - 3 sets + sweater + pair of stockings + graduation gown - grey vests red bow ties for fashion show",
+      uniform: "Nursery full set 170,000/= once (Cash) - 3 sets + sweater + pair of stockings + graduation gown - grey vests red bow ties for fashion show",
       facility: "Graduation Day celebration stage, MDD Music Dance Drama, fashion show confidence, primary readiness",
       care: "P1 readiness assessment, parent meeting, interview prep",
     },
@@ -74,13 +74,13 @@ export default function ClassesPage() {
       boarding: "560k",
       dayFull: "290,000",
       boardingFull: "560,000",
-      color: "border-t-[#1eaaf1]",
-      accent: "bg-[#1eaaf1]",
-      accentText: "text-[#1eaaf1]",
+      color: "border-t-[#1A8FA0]",
+      accent: "bg-[#1A8FA0]",
+      accentText: "text-[#1A8FA0]",
       emoji: "✏️",
       focus: "UNEB competence curriculum - English Math Science SST RE, computer & agriculture intro, smart pupils",
       curriculum: ["English Grammar", "Math (UNEB)", "Science", "SST", "RE (CRE/IRE)", "Computer", "Agriculture", "MDD"],
-      uniform: "Primary 150k - 3 sets + sweater + pair of stockings - maroon sweater green skirt/shorts",
+      uniform: "Primary full set 180,000/= once (Cash) - 3 sets + sweater + pair of stockings - maroon sweater green skirt/shorts",
       facility: "Primary classrooms, library, basketball brick paving court, hand washing, safe compound",
       care: "Supervised prep, porridge break posho beans, Islam embraced hijab allowed white top green skirt, halal meals",
     },
@@ -90,17 +90,17 @@ export default function ClassesPage() {
       age: "9-11 Years",
       time: "7:30am - 5:00pm",
       category: "Primary",
-      day: "310k",
+      day: "320k",
       boarding: "580k",
-      dayFull: "310,000",
+      dayFull: "320,000",
       boardingFull: "580,000",
-      color: "border-t-[#5d50c6]",
-      accent: "bg-[#5d50c6]",
-      accentText: "text-[#5d50c6]",
+      color: "border-t-[#2AB7CA]",
+      accent: "bg-[#2AB7CA]",
+      accentText: "text-[#2AB7CA]",
       emoji: "📖",
       focus: "UNEB deeper - Math Science SST English, agriculture practical, computer lessons, career awareness",
       curriculum: ["English Comprehension", "Math", "Integrated Science", "SST with Agriculture", "Computer Practical", "Farming plot"],
-      uniform: "Primary 150k - 3 sets + sweater + pair of stockings - smart pupils, casual wear evening for boarders",
+      uniform: "Primary full set 180,000/= once (Cash) - 3 sets + sweater + pair of stockings - smart pupils, casual wear evening for boarders",
       facility: "Library, basketball court brick paving, MDD stage traditional wear, agriculture plot",
       care: "Boarding - casual wear evening, prep supervised, balanced diet posho beans veg meat twice, matron care",
     },
@@ -114,14 +114,14 @@ export default function ClassesPage() {
       boarding: "630k",
       dayFull: "350,000",
       boardingFull: "630,000",
-      color: "border-t-[#1e6a8a]",
-      accent: "bg-[#1e6a8a]",
-      accentText: "text-[#1e6a8a]",
+      color: "border-t-[#E53935]",
+      accent: "bg-[#E53935]",
+      accentText: "text-[#E53935]",
       emoji: "🏆",
       highlight: true,
       focus: "PLE intensive - past papers UNEB competence, special coaching, career guidance, discipline",
       curriculum: ["PLE Past Papers", "UNEB Mock Exams", "Special Coaching", "Career Guidance", "Interview Skills", "Fashion Show & MDD"],
-      uniform: "Primary 150k - 3 sets + sweater + pair of stockings + P7 badge - maroon sweater special candidate",
+      uniform: "Primary full set 180,000/= once (Cash) - 3 sets + sweater + pair of stockings + P7 badge - maroon sweater special candidate",
       facility: "PLE special classes, basketball court break, MDD traditional wear, fashion show ministers, safe prep late",
       care: "We embrace Islam as well - hijab allowed halal meals, special meals for candidates, matron care, Islam teachers",
     },
@@ -141,11 +141,11 @@ export default function ClassesPage() {
   const filtered = classes.filter((c) => filter === "All" || c.category === filter);
 
   return (
-    <main className="bg-[#fcfcfc] overflow-x-hidden">
+    <main className="bg-white overflow-x-hidden">
       <style>{`
         @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
         @keyframes fadeUp { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
-        @keyframes pulseGlow { 0%,100%{box-shadow:0 0 0 0 rgba(255,180,0,.35)} 50%{box-shadow:0 0 0 8px rgba(255,180,0,0)} }
+        @keyframes pulseGlow { 0%,100%{box-shadow:0 0 0 0 rgba(229,57,53,.35)} 50%{box-shadow:0 0 0 8px rgba(229,57,53,0)} }
         .animate-float { animation: float 4s ease-in-out infinite; }
         .animate-fadeUp { animation: fadeUp 0.7s ease-out both; }
         .animate-glow { animation: pulseGlow 2.5s infinite; }
@@ -154,18 +154,18 @@ export default function ClassesPage() {
       {/* HERO */}
       <section className="relative h-[360px] md:h-[460px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-[url('/bg_2.jpg')] bg-cover bg-center transition-transform duration-[2000ms]" style={{ transform: `scale(${1 + scrollY * 0.0002})` }}></div>
-        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-[#5d50c6]/20 to-black/70"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-[#2AB7CA]/20 to-black/70"></div>
         <div className="relative text-center text-white px-4 z-10 animate-fadeUp">
           <p className="text-[10px] md:text-[11px] font-medium tracking-[0.2em] bg-white/20 backdrop-blur inline-block px-4 py-2 rounded-full">CLASSES & FEES - BABY TO P7</p>
           <h1 className="text-[34px] md:text-[56px] font-extrabold mt-4 leading-[0.9]">Baby Class to P7</h1>
-          <p className="text-[11px] md:text-[13px] mt-3 opacity-90 max-w-2xl mx-auto bg-black/20 backdrop-blur px-4 py-2 rounded-full">Day & Boarding - Fees included - Kigulu Iganga - FREE Admission 2026 - Van 100k-130k</p>
+          <p className="text-[11px] md:text-[13px] mt-3 opacity-90 max-w-2xl mx-auto bg-black/20 backdrop-blur px-4 py-2 rounded-full">Day & Boarding - Fees included - Kigulu Iganga - FREE Admission 2027 - Van 130k-150k</p>
           {/* BIG PRICE STRIP */}
           <div className="mt-5 flex flex-wrap justify-center gap-3">
             <div className="bg-white text-black rounded-2xl px-5 py-3 text-left shadow-xl">
               <p className="text-[9px] font-bold tracking-widest text-gray-500">DAY SCHOLAR / TERM</p>
               <p className="text-[20px] md:text-[22px] font-extrabold leading-none mt-1">UGX 270,000 <span className="text-[12px] font-medium text-gray-500">— 350,000</span></p>
             </div>
-            <div className="bg-[#ffb400] text-black rounded-2xl px-5 py-3 text-left shadow-xl animate-glow">
+            <div className="bg-[#E53935] text-white rounded-2xl px-5 py-3 text-left shadow-xl animate-glow">
               <p className="text-[9px] font-bold tracking-widest">BOARDING / TERM</p>
               <p className="text-[20px] md:text-[22px] font-extrabold leading-none mt-1">UGX 540,000 <span className="text-[12px] font-medium">— 630,000</span></p>
             </div>
@@ -178,10 +178,10 @@ export default function ClassesPage() {
         <div className="max-w-7xl mx-auto px-4 md:px-6 py-4">
           <div className="flex flex-col lg:flex-row lg:items-center gap-3 justify-between">
             <div className="flex flex-wrap gap-2 text-[10px] md:text-[11px] font-medium">
-              <span className="bg-[#5d50c6] text-white px-4 py-2 rounded-full">🎓 Admission FREE 2026</span>
-              <span className="bg-[#f9fafb] border px-4 py-2 rounded-full">👕 Uniform Nursery 130k • Primary 150k</span>
-              <span className="bg-[#f9fafb] border px-4 py-2 rounded-full">🚌 Van 100k-130k with Matron</span>
-              <span className="bg-[#ffb400] text-black px-4 py-2 rounded-full">📍 3k Boda Iganga Town</span>
+              <span className="bg-[#2AB7CA] text-white px-4 py-2 rounded-full">🎓 Admission FREE 2027</span>
+              <span className="bg-[#EAF7F9] border border-[#2AB7CA]/20 px-4 py-2 rounded-full">👕 Uniform Nursery 170k • Primary 180k</span>
+              <span className="bg-[#EAF7F9] border border-[#2AB7CA]/20 px-4 py-2 rounded-full">🚌 Van 130k-150k with Matron</span>
+              <span className="bg-[#E53935] text-white px-4 py-2 rounded-full">📍 3k Boda Iganga Town</span>
             </div>
 
             {/* FILTER + FEE TOGGLE */}
@@ -191,13 +191,13 @@ export default function ClassesPage() {
                   <button key={f} onClick={() => setFilter(f)} className={`px-4 py-2 rounded-full transition-all ${filter === f ? "bg-[#111827] text-white shadow" : "text-gray-600 hover:text-black"}`}>{f}</button>
                 ))}
               </div>
-              <div className="flex bg-[#fff7e0] border border-[#ffb400]/40 rounded-full p-1 text-[11px] font-bold">
+              <div className="flex bg-[#FDECEC] border border-[#E53935]/40 rounded-full p-1 text-[11px] font-bold">
                 {[
                   { id: "both", label: "Show Both" },
                   { id: "day", label: "Day Only" },
                   { id: "boarding", label: "Boarding Only" },
                 ].map((v: any) => (
-                  <button key={v.id} onClick={() => setFeeView(v.id)} className={`px-4 py-2 rounded-full transition-all ${feeView === v.id ? "bg-[#ffb400] text-black shadow" : "text-gray-600"}`}>{v.label}</button>
+                  <button key={v.id} onClick={() => setFeeView(v.id)} className={`px-4 py-2 rounded-full transition-all ${feeView === v.id ? "bg-[#E53935] text-white shadow" : "text-gray-600"}`}>{v.label}</button>
                 ))}
               </div>
             </div>
@@ -206,14 +206,14 @@ export default function ClassesPage() {
           {/* DESKTOP TABLE */}
           <div className="mt-4 overflow-x-auto rounded-2xl border bg-white hidden md:block">
             <table className="w-full text-[12px]">
-              <thead className="bg-[#111827] text-white"><tr><th className="p-4 text-left font-bold">Class</th><th className="p-4 text-center font-bold">Day Scholar / Term</th><th className="p-4 text-center font-bold">Boarding / Term</th><th className="p-4 text-left font-bold">Uniform - 3 sets + sweater + stockings</th></tr></thead>
+              <thead className="bg-[#111827] text-white"><tr><th className="p-4 text-left font-bold">Class</th><th className="p-4 text-center font-bold">Day Scholar / Term</th><th className="p-4 text-center font-bold">Boarding / Term</th><th className="p-4 text-left font-bold">Uniform - Full Set (Once)</th></tr></thead>
               <tbody className="divide-y divide-gray-100">
                 {classes.map((c: any) => (
-                  <tr key={c.title} className={`transition-colors hover:bg-[#fffbeb] cursor-pointer ${c.highlight ? "bg-[#f9f9fb] font-bold" : ""}`} onClick={() => setFilter(c.category)}>
+                  <tr key={c.title} className={`transition-colors hover:bg-[#EAF7F9] cursor-pointer ${c.highlight ? "bg-[#EAF7F9] font-bold" : ""}`} onClick={() => setFilter(c.category)}>
                     <td className="p-4 font-bold flex items-center gap-2"><span className={`w-3 h-3 rounded-full ${c.accent}`}></span>{c.title} - {c.age}</td>
-                    <td className={`p-4 text-center font-extrabold text-[14px] ${feeView === "boarding" ? "opacity-30" : "text-[#5d50c6]"}`}>UGX {c.dayFull}</td>
+                    <td className={`p-4 text-center font-extrabold text-[14px] ${feeView === "boarding" ? "opacity-30" : "text-[#2AB7CA]"}`}>UGX {c.dayFull}</td>
                     <td className={`p-4 text-center font-extrabold text-[14px] ${feeView === "day" ? "opacity-30" : ""}`}>UGX {c.boardingFull}</td>
-                    <td className="p-4 font-medium">{c.title.includes('Baby') || c.title.includes('Middle') || c.title.includes('Top') ? 'UGX 130,000' : 'UGX 150,000'}</td>
+                    <td className="p-4 font-medium">{c.title.includes('Baby') || c.title.includes('Middle') || c.title.includes('Top') ? 'UGX 170,000' : 'UGX 180,000'}</td>
                   </tr>
                 ))}
               </tbody>
@@ -225,16 +225,16 @@ export default function ClassesPage() {
       {/* MID BANNER */}
       <section className="relative w-full h-[240px] md:h-[320px] overflow-hidden group">
         <div className="absolute inset-0 bg-[url('/bg_classes_mid.jpg')] bg-cover bg-center transition-transform duration-[1500ms] group-hover:scale-105"></div>
-        <div className="absolute inset-0 bg-gradient-to-r from-[#111827]/80 via-[#5d50c6]/30 to-black/60"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-[#111827]/80 via-[#2AB7CA]/30 to-black/60"></div>
         <div className="relative z-10 h-full max-w-7xl mx-auto px-4 md:px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
           <div className="text-white">
-            <p className="text-[11px] tracking-[0.2em] text-[#ffb400] font-bold">FROM PLAY TO PLE</p>
+            <p className="text-[11px] tracking-[0.2em] text-[#E53935] font-bold">FROM PLAY TO PLE</p>
             <h2 className="text-[22px] md:text-[32px] font-bold leading-tight mt-2">Every Class Has a Purpose<br/>Baby 3y → P7 PLE</h2>
             <p className="text-white/70 text-[11px] md:text-[12px] mt-2 max-w-xl">Toilet training help → Early reading → Graduation → UNEB competence → PLE intensive past papers</p>
           </div>
           <div className="flex gap-3">
             <div className="bg-white rounded-2xl px-5 py-3 text-left"><p className="text-[9px] font-bold tracking-widest text-gray-500">DAY SCHOLAR</p><p className="text-[16px] font-extrabold">270k - 350k</p></div>
-            <div className="bg-[#ffb400] rounded-2xl px-5 py-3 text-left"><p className="text-[9px] font-bold tracking-widest">BOARDING</p><p className="text-[16px] font-extrabold">540k - 630k</p></div>
+            <div className="bg-[#E53935] text-white rounded-2xl px-5 py-3 text-left"><p className="text-[9px] font-bold tracking-widest">BOARDING</p><p className="text-[16px] font-extrabold">540k - 630k</p></div>
           </div>
         </div>
       </section>
@@ -244,7 +244,7 @@ export default function ClassesPage() {
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="text-center">
             <h2 className="text-[28px] md:text-[40px] font-bold">
-              <span className="text-[#5d50c6]">Full Class Details</span> <span className="text-[#b88a2b]">+ Fees</span>
+              <span className="text-[#2AB7CA]">Full Class Details</span> <span className="text-[#E53935]">+ Fees</span>
             </h2>
             <p className="text-gray-500 text-[11px] md:text-[13px] mt-2 max-w-2xl mx-auto">Tap a card to expand • Use Day / Boarding toggle above to compare prices • {filtered.length} classes showing</p>
           </div>
@@ -253,36 +253,36 @@ export default function ClassesPage() {
             {filtered.map((c: any, i: number) => {
               const isOpen = expanded === c.title;
               return (
-              <div key={c.title} onClick={() => setExpanded(isOpen ? null : c.title)} className={`cursor-pointer group bg-white rounded-[24px] border border-gray-100 shadow-sm border-t-4 ${c.color} overflow-hidden hover:shadow-2xl transition-all duration-500 hover:-translate-y-1.5 animate-fadeUp ${c.highlight ? "lg:col-span-2 ring-2 ring-[#ffb400]/40" : ""}`} style={{animationDelay:`${i*0.08}s`}}>
+              <div key={c.title} onClick={() => setExpanded(isOpen ? null : c.title)} className={`cursor-pointer group bg-white rounded-[24px] border border-gray-100 shadow-sm border-t-4 ${c.color} overflow-hidden hover:shadow-2xl transition-all duration-500 hover:-translate-y-1.5 animate-fadeUp ${c.highlight ? "lg:col-span-2 ring-2 ring-[#E53935]/40" : ""}`} style={{animationDelay:`${i*0.08}s`}}>
                 <div className="p-6 md:p-7">
                   <div className="flex justify-between gap-3 items-start">
                     <div className="flex items-center gap-3">
                       <div className={`w-[56px] h-[56px] ${c.accent} rounded-2xl flex items-center justify-center text-white text-[24px] shadow-md group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 animate-float`} style={{animationDelay:`${i*0.2}s`}}>{c.emoji}</div>
                       <div>
-                        <span className="text-[10px] font-bold bg-[#f9fafb] border text-[#5d50c6] px-3 py-1 rounded-full">{c.badge} • {c.category.toUpperCase()}</span>
-                        <h3 className="font-bold text-[19px] md:text-[21px] leading-tight mt-1.5 text-[#111827] group-hover:text-[#5d50c6] transition-colors">{c.title}</h3>
+                        <span className="text-[10px] font-bold bg-[#EAF7F9] border border-[#2AB7CA]/20 text-[#2AB7CA] px-3 py-1 rounded-full">{c.badge} • {c.category.toUpperCase()}</span>
+                        <h3 className="font-bold text-[19px] md:text-[21px] leading-tight mt-1.5 text-[#111827] group-hover:text-[#2AB7CA] transition-colors">{c.title}</h3>
                         <p className="text-[11px] font-medium text-gray-500">⏰ {c.time} • {c.age}</p>
                       </div>
                     </div>
-                    {c.highlight && <span className="bg-[#ffb400] text-black text-[10px] font-extrabold px-3 py-1.5 rounded-full animate-glow whitespace-nowrap">★ PLE SPECIAL</span>}
+                    {c.highlight && <span className="bg-[#E53935] text-white text-[10px] font-extrabold px-3 py-1.5 rounded-full animate-glow whitespace-nowrap">★ PLE SPECIAL</span>}
                   </div>
 
-                  <p className="text-[12px] md:text-[13px] font-bold text-[#b88a2b] mt-4 leading-[1.5]">{c.age} - {c.focus}</p>
+                  <p className="text-[12px] md:text-[13px] font-bold text-[#E53935] mt-4 leading-[1.5]">{c.age} - {c.focus}</p>
 
                   {/* BIG PRICE BOXES - THE MAIN FIX */}
                   <div className={`mt-5 grid gap-3 ${feeView === "both" ? "grid-cols-2" : "grid-cols-1"}`}>
                     {(feeView === "both" || feeView === "day") && (
-                      <div className={`rounded-2xl p-4 border-2 transition-all ${feeView === "day" ? "border-[#5d50c6] bg-[#f0f0ff] scale-[1.02] shadow-lg" : "border-gray-100 bg-[#fcfcfc] group-hover:border-[#5d50c6]/30"}`}>
-                        <p className="text-[10px] font-extrabold tracking-widest text-[#5d50c6]">☀️ DAY SCHOLAR</p>
+                      <div className={`rounded-2xl p-4 border-2 transition-all ${feeView === "day" ? "border-[#2AB7CA] bg-[#EAF7F9] scale-[1.02] shadow-lg" : "border-gray-100 bg-[#EAF7F9] group-hover:border-[#2AB7CA]/30"}`}>
+                        <p className="text-[10px] font-extrabold tracking-widest text-[#2AB7CA]">☀️ DAY SCHOLAR</p>
                         <p className="text-[22px] md:text-[26px] font-extrabold text-[#111827] leading-none mt-2">UGX {c.dayFull}</p>
-                        <p className="text-[11px] text-gray-500 font-medium mt-1.5">per term • Day {c.day}</p>
+                        <p className="text-[11px] text-gray-500 font-medium mt-1.5">per term • Banked • Day {c.day}</p>
                       </div>
                     )}
                     {(feeView === "both" || feeView === "boarding") && (
-                      <div className={`rounded-2xl p-4 border-2 transition-all ${feeView === "boarding" ? "border-[#ffb400] bg-[#fffbeb] scale-[1.02] shadow-lg" : "border-gray-100 bg-[#111827] text-white group-hover:border-[#ffb400]"}`}>
-                        <p className="text-[10px] font-extrabold tracking-widest text-[#ffb400]">🏠 BOARDING</p>
+                      <div className={`rounded-2xl p-4 border-2 transition-all ${feeView === "boarding" ? "border-[#E53935] bg-[#FDECEC] scale-[1.02] shadow-lg" : "border-gray-100 bg-[#111827] text-white group-hover:border-[#E53935]"}`}>
+                        <p className="text-[10px] font-extrabold tracking-widest text-[#E53935]">🏠 BOARDING</p>
                         <p className="text-[22px] md:text-[26px] font-extrabold leading-none mt-2">UGX {c.boardingFull}</p>
-                        <p className="text-[11px] opacity-70 font-medium mt-1.5">per term • Boarding {c.boarding}</p>
+                        <p className="text-[11px] opacity-70 font-medium mt-1.5">per term • Banked • Boarding {c.boarding}</p>
                       </div>
                     )}
                   </div>
@@ -298,9 +298,9 @@ export default function ClassesPage() {
                       <div className="space-y-4">
                         <div>
                           <p className="text-[10px] font-bold tracking-widest text-gray-400">CURRICULUM</p>
-                          <div className="flex flex-wrap gap-1.5 mt-2">{c.curriculum.map((item: string) => <span key={item} className="text-[11px] bg-[#fcfcfc] border border-gray-100 px-3 py-1.5 rounded-full font-medium">{item}</span>)}</div>
+                          <div className="flex flex-wrap gap-1.5 mt-2">{c.curriculum.map((item: string) => <span key={item} className="text-[11px] bg-[#EAF7F9] border border-gray-100 px-3 py-1.5 rounded-full font-medium">{item}</span>)}</div>
                         </div>
-                        <div className="bg-[#fffbeb] rounded-xl p-3">
+                        <div className="bg-[#FDECEC] rounded-xl p-3">
                           <p className="text-[10px] font-bold tracking-widest text-gray-400">UNIFORM</p>
                           <p className="text-[12px] text-gray-700 mt-1 leading-[1.5] font-medium">{c.uniform}</p>
                         </div>
@@ -322,12 +322,12 @@ export default function ClassesPage() {
                   <div className="mt-6 flex flex-col sm:flex-row gap-3">
                     <div className="flex-1 bg-[#111827] text-white rounded-2xl px-5 py-4 flex items-center justify-between">
                       <div>
-                        <p className="text-[10px] font-bold tracking-widest text-[#ffb400]">FEES / TERM</p>
+                        <p className="text-[10px] font-bold tracking-widest text-[#E53935]">FEES / TERM (BANKED)</p>
                         <p className="text-[14px] md:text-[15px] font-extrabold mt-1">Day UGX {c.dayFull} • Boarding UGX {c.boardingFull}</p>
                       </div>
                       <span className="text-[20px]">→</span>
                     </div>
-                    <Link href="/apply" onClick={(e) => e.stopPropagation()} className="bg-[#ffb400] hover:bg-[#ffaa00] hover:scale-[1.03] active:scale-95 text-black text-[14px] font-extrabold px-7 py-4 rounded-2xl text-center transition-all shadow-lg flex items-center justify-center">Apply FREE →</Link>
+                    <Link href="/apply" onClick={(e) => e.stopPropagation()} className="bg-[#E53935] hover:bg-[#C62828] hover:scale-[1.03] active:scale-95 text-white text-[14px] font-extrabold px-7 py-4 rounded-2xl text-center transition-all shadow-lg flex items-center justify-center">Apply FREE →</Link>
                   </div>
                 </div>
                 <div className={`h-1.5 w-full ${c.accent}`}></div>
@@ -336,23 +336,32 @@ export default function ClassesPage() {
             })}
           </div>
 
+          {/* FULL OFFICIAL FEES BREAKDOWN */}
           <div className="mt-12 bg-white border border-gray-100 rounded-[20px] p-6 md:p-8 shadow-sm">
-            <h3 className="font-bold text-[16px] text-[#111827]">What Fees Include + Extra</h3>
+            <h3 className="font-bold text-[16px] text-[#111827]">Full Fees Structure — As Per School</h3>
+            <p className="text-[11px] text-gray-500 mt-1">Call Madam Agnes: MTN 0782198528 • Admission FREE</p>
             <div className="mt-5 grid md:grid-cols-3 gap-4 text-[12px]">
               {[
+                "Admission: FREE for ALL classes",
+                "Development fee: UGX 20,000/= once a year (Cash)",
+                "Medical: UGX 10,000/= per term (Cash)",
+                "Requirements: UGX 30,000/= per term (Cash)",
+                "Uniform Nursery: UGX 170,000/= full set once (Cash)",
+                "Uniform Primary: UGX 180,000/= full set once (Cash)",
+                "Boarding uniform: UGX 70,000/= full set once (Banked)",
+                "Hair cutting: UGX 5,000/= per term (Banked)",
+                "Transport / Van: UGX 130,000 - 150,000/= per term (Cash) with Matron",
                 "Tuition: UNEB competence English Math Science SST RE Computer Agriculture",
                 "Meals: Porridge break + posho beans greens meat twice - halal on request",
                 "Boarding: Dorms matron care casual wear evening supervised prep safe compound",
-                "Uniform: Nursery UGX 130,000 • Primary UGX 150,000 - 3 sets + sweater + pair of stockings - grey vests red bow ties functions",
-                "Transport: Van 100k-130k with matron - 3k boda Iganga Town option",
-                "Admission: FREE 2026 - birth certificate + photos only - MTN 0782198528",
               ].map((txt: string, idx: number) => (
-                <div key={idx} className="flex gap-2 bg-[#fcfcfc] rounded-xl p-4 border border-gray-50 hover:bg-[#fffbeb] hover:scale-[1.02] transition-all cursor-default">
-                  <span className="text-[#5d50c6] font-bold text-[16px]">•</span>
+                <div key={idx} className="flex gap-2 bg-[#EAF7F9] rounded-xl p-4 border border-gray-50 hover:bg-[#FDECEC] hover:scale-[1.02] transition-all cursor-default">
+                  <span className="text-[#2AB7CA] font-bold text-[16px]">•</span>
                   <p className="text-gray-600 leading-[1.6]">{txt}</p>
                 </div>
               ))}
             </div>
+            <p className="text-[11px] text-gray-500 mt-5">Day fees (Banked): Baby-Top 270k • P1-P3 290k • P4-P6 320k • P7 350k — Boarding fees (Banked): Nursery 540k • P1-P3 560k • P4-P6 580k • P7 630k</p>
           </div>
         </div>
       </section>
@@ -362,9 +371,9 @@ export default function ClassesPage() {
         <div className="absolute inset-0 bg-[#111827]/85"></div>
         <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-6 py-12 text-center">
           <h3 className="font-bold text-[22px] md:text-[28px] text-white">Ready for Baby to P7?</h3>
-          <p className="text-[12px] text-white/60 mt-2">Kigulu Iganga - MTN 0782198528 - 3k Boda Town - Van 100k-130k - Admission FREE 2026</p>
+          <p className="text-[12px] text-white/60 mt-2">Kigulu Iganga - MTN 0782198528 - 3k Boda Town - Van 130k-150k - Admission FREE 2027</p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
-            <Link href="/apply" className="bg-[#ffb400] text-black px-8 py-3.5 rounded-full text-[13px] font-extrabold hover:scale-105 transition-transform shadow-xl">Apply Now FREE</Link>
+            <Link href="/apply" className="bg-[#E53935] text-white px-8 py-3.5 rounded-full text-[13px] font-extrabold hover:scale-105 transition-transform shadow-xl">Apply Now FREE</Link>
             <Link href="/contact" className="bg-white/10 backdrop-blur border border-white/20 text-white px-8 py-3.5 rounded-full text-[13px] font-medium hover:bg-white hover:text-black transition-colors">Contact</Link>
           </div>
         </div>
