@@ -9,7 +9,7 @@ export default function HomePage() {
     { name: "John Mukasa", role: "Father", text: "Safe vans, good food and teachers who really know our daughter by name. Worth every shilling.", img: "/parent_john.jpg" },
   ];
 
-  const heroImages = ["/hero1.jpg", "/hero2.jpg", "/hero3.jpg"];
+  const heroImages = ["/hero1.JPG", "/hero2.JPG", "/hero3.JPG"];
 
   const [current, setCurrent] = useState(0);
   const [heroCurrent, setHeroCurrent] = useState(0);

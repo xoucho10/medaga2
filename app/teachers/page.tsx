@@ -11,7 +11,7 @@ export default function TeachersPage() {
       accent: "bg-[#2AB7CA]",
       members: [
         { name: "Director / Founder", role: "Director / Founder", tag: "FOUNDER", desc: "Founder & Vision bearer. Overall school ownership, strategy, Kigulu Iganga development. God-fearing leadership.", subjects: "Leadership • Vision • Community", exp: "Founder", img: "/teachers/director.jpg" },
-        { name: "Headteacher", role: "Headteacher", tag: "HEADTEACHER", desc: "Overall administration, UNEB registration, PLE results, discipline maroon sweater green, teachers management, assembly.", subjects: "Admin • UNEB • PLE • Discipline", exp: "15+ Years", img: "/teachers/headteacher.jpg" },
+        { name: "Headteacher", role: "Headteacher", tag: "HEADTEACHER", desc: "Overall administration, UNEB registration, PLE results, discipline maroon sweater green, teachers management, assembly.", subjects: "Admin • UNEB • PLE • Discipline", exp: "15+ Years", img: "/teachers/headteacher.JPG" },
         { name: "Deputy Headteacher", role: "Deputy Headteacher", tag: "DEPUTY", desc: "Deputy administration, timetabling, teachers supervision, assembly, stand-in for Headteacher, parents.", subjects: "Timetable • Supervision • Parents", exp: "10+ Years", img: "/teachers/deputy.jpg" },
       ]
     },
@@ -76,7 +76,7 @@ export default function TeachersPage() {
     },
   ];
 
-  const heroImages = ["/teacher.jpg", "/teacher2.jpg"];
+  const heroImages = ["/teacher.JPG", "/teacher2.jpg"];
 
   const [scrollY, setScrollY] = useState(0);
   const [heroCurrent, setHeroCurrent] = useState(0);

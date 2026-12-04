@@ -127,7 +127,7 @@ export default function ClassesPage() {
     },
   ];
 
-  const heroImages = ["/class1.jpg", "/class2.jpg", "/class3.jpg", "/class4.jpg"];
+  const heroImages = ["/class1.JPG", "/class2.JPG", "/class3.JPG", "/class4.JPG"];
 
   const [scrollY, setScrollY] = useState(0);
   const [heroCurrent, setHeroCurrent] = useState(0);
@@ -170,8 +170,8 @@ export default function ClassesPage() {
 
       {/* HERO */}
       <section className="relative h-[360px] md:h-[460px] flex items-center justify-center overflow-hidden">
-        {/* BASE LAYER - class1.jpg always visible instantly, prevents blank */}
-        <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url('/class1.jpg')`, transform: `scale(${1 + scrollY * 0.0002})` }}></div>
+        {/* BASE LAYER - class1.JPG always visible instantly, prevents blank */}
+        <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url('/class1.JPG')`, transform: `scale(${1 + scrollY * 0.0002})` }}></div>
         <div className="absolute inset-0 transition-transform duration-[2000ms]" style={{ transform: `scale(${1 + scrollY * 0.0002})` }}>
           {heroImages.map((src, i) => (
             <div
