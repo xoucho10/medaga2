@@ -16,23 +16,28 @@ export default function GalleryPage() {
     { id: 8, cat: "Primary", title: "P7 PLE Candidates", sub: "P7 Day 350k Board 630k Next Year", color: "bg-[#E53935]", img: "/gallery/p7.jpg", desc: "Special coaching", h: "md:h-[300px]" },
     { id: 9, cat: "Islam Embraced", title: "Hijab Allowed", sub: "White Top Green Skirt Hijab", color: "bg-[#2AB7CA]", img: "/gallery/hijab.jpg", desc: "We embrace Islam as well", h: "md:h-[280px]" },
     { id: 10, cat: "Islam Embraced", title: "Halal Meals", sub: "Porridge Break + Posho Beans Meat Twice", color: "bg-[#1A8FA0]", img: "/gallery/halal-meals.jpg", desc: "Muslim & Christian together", h: "md:h-[260px]" },
-    { id: 11, cat: "Fashion Show", title: "Grey Vests Red Bow Ties", sub: "Ministers & Confidence", color: "bg-[#E53935]", img: "/gallery/fashion-boy.jpg", desc: "Fashion Show Day", h: "md:h-[320px]" },
-    { id: 12, cat: "Fashion Show", title: "Traditional Wear", sub: "MDD Music Dance Drama", color: "bg-[#E53935]", img: "/gallery/mdd.jpg", desc: "Culture & Talent", h: "md:h-[300px]" },
+    { id: 11, cat: "Fashion Show", title: "Grey Vests Red Bow Ties", sub: "Ministers & Confidence", color: "bg-[#E53935]", img: "/fashion1.jpg", desc: "Fashion Show Day", h: "md:h-[320px]" },
+    { id: 12, cat: "Fashion Show", title: "Traditional Wear", sub: "MDD Music Dance Drama", color: "bg-[#E53935]", img: "/fashion2.jpg", desc: "Culture & Talent", h: "md:h-[300px]" },
     { id: 13, cat: "Sports", title: "Basketball Brick Court", sub: "Inter-house Sports Day", color: "bg-[#2AB7CA]", img: "/gallery/basketball.jpg", desc: "Brick Paving Court", h: "md:h-[300px]" },
     { id: 14, cat: "Sports", title: "Football & Athletics", sub: "Field & Sports", color: "bg-[#2AB7CA]", img: "/gallery/football.jpg", desc: "Sports facilities", h: "md:h-[260px]" },
-    { id: 15, cat: "Boarding", title: "Dormitories", sub: "Matron Care - Casual Wear Evening", color: "bg-[#2AB7CA]", img: "/gallery/dorm.jpg", desc: "Boys/Girls separate", h: "md:h-[280px]" },
-    { id: 16, cat: "Boarding", title: "Prep & Dining", sub: "Supervised Prep - Balanced Diet", color: "bg-[#1A8FA0]", img: "/gallery/dining.jpg", desc: "Safe compound", h: "md:h-[260px]" },
-    { id: 17, cat: "Transport", title: "School Van", sub: "100k-130k with Matron", color: "bg-[#2AB7CA]", img: "/gallery/van.jpg", desc: "Safe routes", h: "md:h-[280px]" },
-    { id: 18, cat: "Transport", title: "Kigulu Location", sub: "3k Boda from Iganga Town", color: "bg-[#E53935]", img: "/gallery/location.jpg", desc: "Kigulu Iganga District", h: "md:h-[260px]" },
-    { id: 19, cat: "Events", title: "Parents Day", sub: "Parent Meeting", color: "bg-[#E53935]", img: "/gallery/parents-day.jpg", desc: "Community", h: "md:h-[280px]" },
-    { id: 20, cat: "Events", title: "Debate & Quiz", sub: "Inter-school", color: "bg-[#2AB7CA]", img: "/gallery/debate.jpg", desc: "Academics", h: "md:h-[260px]" },
-    { id: 21, cat: "Events", title: "Ramadan & Prayers", sub: "Respect for All Faiths", color: "bg-[#2AB7CA]", img: "/gallery/prayer.jpg", desc: "Inclusive", h: "md:h-[300px]" },
-    { id: 22, cat: "Events", title: "Admission FREE 2026", sub: "Apply Now MTN 0782198528", color: "bg-[#E53935]", img: "/gallery/admission.jpg", desc: "Free admission", h: "md:h-[280px]" },
+    { id: 15, cat: "Sports", title: "Football 1", sub: "Football - Inter-house Sports", color: "bg-[#2AB7CA]", img: "/football1.jpg", desc: "Football field", h: "md:h-[300px]" },
+    { id: 16, cat: "Sports", title: "Football 2", sub: "Football - Team & Training", color: "bg-[#E53935]", img: "/football2.jpg", desc: "Football training", h: "md:h-[280px]" },
+    { id: 17, cat: "Boarding", title: "Dormitories", sub: "Matron Care - Casual Wear Evening", color: "bg-[#2AB7CA]", img: "/gallery/dorm.jpg", desc: "Boys/Girls separate", h: "md:h-[280px]" },
+    { id: 18, cat: "Boarding", title: "Prep & Dining", sub: "Supervised Prep - Balanced Diet", color: "bg-[#1A8FA0]", img: "/gallery/dining.jpg", desc: "Safe compound", h: "md:h-[260px]" },
+    { id: 19, cat: "Transport", title: "School Van", sub: "100k-130k with Matron", color: "bg-[#2AB7CA]", img: "/gallery/van.jpg", desc: "Safe routes", h: "md:h-[280px]" },
+    { id: 20, cat: "Transport", title: "Kigulu Location", sub: "3k Boda from Iganga Town", color: "bg-[#E53935]", img: "/gallery/location.jpg", desc: "Kigulu Iganga District", h: "md:h-[260px]" },
+    { id: 21, cat: "Events", title: "Parents Day", sub: "Parent Meeting", color: "bg-[#E53935]", img: "/gallery/parents-day.jpg", desc: "Community", h: "md:h-[280px]" },
+    { id: 22, cat: "Events", title: "Debate & Quiz", sub: "Inter-school", color: "bg-[#2AB7CA]", img: "/gallery/debate.jpg", desc: "Academics", h: "md:h-[260px]" },
+    { id: 23, cat: "Events", title: "Ramadan & Prayers", sub: "Respect for All Faiths", color: "bg-[#2AB7CA]", img: "/gallery/prayer.jpg", desc: "Inclusive", h: "md:h-[300px]" },
+    { id: 24, cat: "Events", title: "Admission FREE 2026", sub: "Apply Now MTN 0782198528", color: "bg-[#E53935]", img: "/gallery/admission.jpg", desc: "Free admission", h: "md:h-[280px]" },
   ];
+
+  const heroImages = ["/gallery1.jpg", "/gallery2.jpg", "/gallery3.jpg", "/gallery4.jpg"];
 
   const [activeCat, setActiveCat] = useState("All");
   const [lightbox, setLightbox] = useState<any>(null);
   const [scrollY, setScrollY] = useState(0);
+  const [heroCurrent, setHeroCurrent] = useState(0);
 
   useEffect(() => {
     const onScroll = () => setScrollY(window.scrollY);
@@ -40,7 +45,23 @@ export default function GalleryPage() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const filtered = activeCat === "All" ? gallery : gallery.filter((g) => g.cat === activeCat);
+  // PRELOAD HERO IMAGES - fixes blank first paint
+  useEffect(() => {
+    heroImages.forEach((src) => {
+      const img = new Image();
+      img.src = src;
+    });
+  }, []);
+
+  // HERO ROTATION - every 4 sec
+  useEffect(() => {
+    const heroId = setInterval(() => setHeroCurrent((prev) => (prev + 1) % heroImages.length), 4000);
+    return () => clearInterval(heroId);
+  }, [heroImages.length]);
+
+  // FILTER + SORT BY CATEGORY - so All page groups Sports together, and Sports filter shows all 4
+  const filtered = (activeCat === "All" ? [...gallery] : gallery.filter((g) => g.cat === activeCat))
+    .sort((a, b) => categories.indexOf(a.cat) - categories.indexOf(b.cat) || a.id - b.id);
 
   return (
     <main className="bg-white min-h-screen overflow-x-hidden">
@@ -52,7 +73,17 @@ export default function GalleryPage() {
       `}</style>
 
       <section className="relative h-[360px] md:h-[480px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/bg_2.jpg')] bg-cover bg-center transition-transform duration-[2000ms]" style={{ transform: `scale(${1 + scrollY * 0.0002})` }}></div>
+        {/* BASE LAYER - gallery1.jpg always visible instantly, prevents blank */}
+        <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url('/gallery1.jpg')`, transform: `scale(${1 + scrollY * 0.0002})` }}></div>
+        <div className="absolute inset-0 transition-transform duration-[2000ms]" style={{ transform: `scale(${1 + scrollY * 0.0002})` }}>
+          {heroImages.map((src, i) => (
+            <div
+              key={src}
+              className={`absolute inset-0 bg-cover bg-center transition-opacity duration-[1000ms] ${i === heroCurrent ? "opacity-100" : "opacity-0"}`}
+              style={{ backgroundImage: `url('${src}')` }}
+            />
+          ))}
+        </div>
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-[#2AB7CA]/20 to-black/70"></div>
         <div className="relative text-center text-white px-4 z-10 animate-fadeUp">
           <p className="text-[10px] md:text-[11px] font-medium tracking-[0.2em] bg-white/20 backdrop-blur inline-block px-4 py-2 rounded-full">GALLERY - LIFE AT MEDAG</p>
@@ -69,7 +100,7 @@ export default function GalleryPage() {
               onClick={() => setActiveCat(cat)}
               className={`whitespace-nowrap text-[11px] font-medium px-5 py-2.5 rounded-full border transition-all shrink-0 ${cat === activeCat ? "bg-[#2AB7CA] text-white border-[#2AB7CA] shadow-md scale-105" : "bg-[#EAF7F9] text-gray-600 border-gray-200 hover:border-[#2AB7CA] hover:text-[#2AB7CA]"}`}
             >
-              {cat}
+              {cat} {cat === "Sports" ? `(${gallery.filter((g) => g.cat === "Sports").length})` : ""}
             </button>
           ))}
         </div>

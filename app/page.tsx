@@ -9,7 +9,10 @@ export default function HomePage() {
     { name: "John Mukasa", role: "Father", text: "Safe vans, good food and teachers who really know our daughter by name. Worth every shilling.", img: "/parent_john.jpg" },
   ];
 
+  const heroImages = ["/hero1.jpg", "/hero2.jpg", "/hero3.jpg"];
+
   const [current, setCurrent] = useState(0);
+  const [heroCurrent, setHeroCurrent] = useState(0);
   const [scrollY, setScrollY] = useState(0);
   const statsRef = useRef<HTMLDivElement>(null);
   const [countUp, setCountUp] = useState(false);
@@ -28,6 +31,12 @@ export default function HomePage() {
     return () => { clearInterval(id); window.removeEventListener("scroll", onScroll); };
   }, [testimonials.length]);
 
+  // HERO ROTATION - every 4 sec, independent from testimonials
+  useEffect(() => {
+    const heroId = setInterval(() => setHeroCurrent((prev) => (prev + 1) % heroImages.length), 4000);
+    return () => clearInterval(heroId);
+  }, [heroImages.length]);
+
   return (
     <main className="overflow-x-hidden">
       <style>{`
@@ -43,7 +52,15 @@ export default function HomePage() {
 
       {/* ===== 1. HERO - PARALLAX + FADE UP ===== */}
       <section className="relative h-[75vh] md:h-[88vh] min-h-[620px] md:min-h-[740px] bg-white overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/hero-kiddos.jpg')] bg-cover bg-center transition-transform duration-[2000ms]" style={{ transform: `scale(${1 + scrollY * 0.0002}) translateY(${scrollY * 0.15}px)` }}></div>
+        <div className="absolute inset-0 transition-transform duration-[2000ms]" style={{ transform: `scale(${1 + scrollY * 0.0002}) translateY(${scrollY * 0.15}px)` }}>
+          {heroImages.map((src, i) => (
+            <div
+              key={src}
+              className={`absolute inset-0 bg-cover bg-center transition-opacity duration-[1000ms] ${i === heroCurrent ? "opacity-100" : "opacity-0"}`}
+              style={{ backgroundImage: `url('${src}')` }}
+            />
+          ))}
+        </div>
         <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/30 to-black/50"></div>
         <div className="relative z-10 max-w-7xl mx-auto px-4 h-full flex flex-col items-center justify-center text-center pt-10 pb-40">
           <h1 className="text-[34px] sm:text-[44px] md:text-[58px] font-extrabold text-white leading-[1.05] drop-shadow-xl animate-fadeUp">
@@ -237,7 +254,7 @@ export default function HomePage() {
             {[
               { name: "Baby Class", day: "UGX 250,000", board: "UGX 540,000 Boarding", img: "/pricing_baby.jpg", btn: "bg-[#2AB7CA] hover:bg-[#1A8FA0]", desc: "Half-day mornings for toddlers, with play, songs and a healthy snack." },
               { name: "Middle / Top", day: "UGX 250,000", board: "UGX 540,000 Boarding", img: "/pricing_middle.jpg", btn: "bg-[#E53935] hover:bg-[#C62828]", desc: "Full school days with lessons, outdoor play, lunch and a rest time." },
-              { name: "Primary P1-P5", day: "UGX 280k-320k", board: "UGX 560k-600k Boarding", img: "/pricing_p1p5.jpg", btn: "bg-[#2AB7CA] hover:bg-[#1A8FA0]", desc: "Full days plus after-school club, homework support and a monthly progress report." },
+              { name: "Primary P1-P5", day: "UGX 280k-320k", board: "UGX 560k-600k Boarding", img: "/pricing_p1p5.jpg", btn: "bg-[#2AB7CA] hover:bg-[#1A8FA0]", desc: "Full school days plus after-school club, homework support and a monthly progress report." },
               { name: "Primary P6-P7", day: "UGX 350,000", board: "UGX 630,000 Boarding", img: "/pricing_p6p7.jpg", btn: "bg-[#E53935] hover:bg-[#C62828]", desc: "Our complete programme with extended hours, exam prep, and holiday camps." },
             ].map((p: any) => (
               <div key={p.name} className="group bg-[#EAF7F9] text-center pb-6 flex flex-col rounded-2xl overflow-hidden transition-all duration-500 hover:-translate-y-2 hover:shadow-xl">

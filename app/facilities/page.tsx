@@ -4,26 +4,51 @@ import { useState, useEffect } from "react";
 
 export default function FacilitiesPage() {
   const facilities = [
-    { icon: "🏫", title: "Nursery Colorful Buildings", desc: "Blue, green, yellow, red blocks - kid-friendly, bright, separate gate for safety", tag: "Nursery", color: "bg-[#2AB7CA]" },
-    { icon: "🎠", title: "Play Area - Merry-Go-Round", desc: "Merry-go-round, swings, slide, sand pit - supervised play, soft ground", tag: "Play", color: "bg-[#E53935]" },
-    { icon: "📚", title: "Primary Classrooms", desc: "Spacious P1-P7 classrooms, desks, blackboards, good ventilation, charts", tag: "Primary", color: "bg-[#1A8FA0]" },
-    { icon: "🏀", title: "Basketball Court - Brick Paving", desc: "Brick-paved court for basketball, inter-house sports, assembly", tag: "Sports", color: "bg-[#2AB7CA]" },
-    { icon: "🛏️", title: "Boarding Dormitories", desc: "Separate boys/girls dorms, matron care, casual wear evening, safe Kigulu compound", tag: "Boarding", color: "bg-[#1A8FA0]" },
-    { icon: "🍲", title: "Dining & Halal Meals", desc: "Porridge break + lunch posho, beans, meat twice weekly - halal meals on request", tag: "Meals", color: "bg-[#E53935]" },
-    { icon: "🚌", title: "Transport Van with Matron", desc: "100k-130k per term, matron in van, safe routes, 3k boda from Iganga Town option", tag: "Transport", color: "bg-[#2AB7CA]" },
-    { icon: "🚻", title: "Kid-Size Toilets & Hand Washing", desc: "Nursery kid-size toilets, hand washing stations, hygiene training, clean", tag: "Hygiene", color: "bg-[#E53935]" },
-    { icon: "🎨", title: "Fashion Show & MDD Stage", desc: "Grey vests, red bow ties fashion show, MDD music dance drama, traditional wear", tag: "Creative", color: "bg-[#2AB7CA]" },
-    { icon: "📖", title: "Library & Reading Corner", desc: "Story books, early readers, P1-P7 textbooks, reading culture", tag: "Academic", color: "bg-[#1A8FA0]" },
-    { icon: "💧", title: "Safe Water & Compound", desc: "Clean water, safe fenced compound, supervised prep, secure gate", tag: "Safety", color: "bg-[#2AB7CA]" },
-    { icon: "☪️", title: "Prayer & Islam Friendly", desc: "Hijab allowed white top green skirt, prayer space, Ramadan respect, Muslim teachers", tag: "Inclusive", color: "bg-[#E53935]" },
+    { title: "Nursery Colorful Buildings", tag: "Nursery", color: "bg-[#2AB7CA]", imgs: ["/nursery.JPG"] },
+    { title: "Play Area - Merry-Go-Round", tag: "Play", color: "bg-[#E53935]", imgs: ["/play1.JPG", "/play2.JPG"] },
+    { title: "Primary Classrooms", tag: "Primary", color: "bg-[#1A8FA0]", imgs: ["/primary.JPG"] },
+    { title: "Basketball Court - Brick Paving", tag: "Sports", color: "bg-[#2AB7CA]" },
+    { title: "Boarding Dormitories", tag: "Boarding", color: "bg-[#1A8FA0]" },
+    { title: "Dining & Halal Meals", tag: "Meals", color: "bg-[#E53935]" },
+    { title: "Transport Van with Matron", tag: "Transport", color: "bg-[#2AB7CA]" },
+    { title: "Kid-Size Toilets & Hand Washing", tag: "Hygiene", color: "bg-[#E53935]" },
+    { title: "Fashion Show & MDD Stage", tag: "Creative", color: "bg-[#2AB7CA]", imgs: ["/mdd1.JPG", "/mdd2.JPG"] },
+    { title: "Library & Reading Corner", tag: "Academic", color: "bg-[#1A8FA0]" },
+    { title: "Safe Water & Compound", tag: "Safety", color: "bg-[#2AB7CA]" },
+    { title: "Prayer & Islam Friendly", tag: "Inclusive", color: "bg-[#E53935]" },
   ];
 
+  const heroImages = ["/facility1.JPG", "/facility2.JPG"];
+  const playImages = ["/play1.JPG", "/play2.JPG"];
+  const mddImages = ["/mdd1.JPG", "/mdd2.JPG"];
+
   const [scrollY, setScrollY] = useState(0);
+  const [heroCurrent, setHeroCurrent] = useState(0);
+  const [playCurrent, setPlayCurrent] = useState(0);
+  const [mddCurrent, setMddCurrent] = useState(0);
   useEffect(() => {
     const onScroll = () => setScrollY(window.scrollY);
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  // HERO ROTATION - every 4 sec
+  useEffect(() => {
+    const heroId = setInterval(() => setHeroCurrent((prev) => (prev + 1) % heroImages.length), 4000);
+    return () => clearInterval(heroId);
+  }, [heroImages.length]);
+
+  // PLAY AREA SHUFFLE - every 5 sec
+  useEffect(() => {
+    const playId = setInterval(() => setPlayCurrent((prev) => (prev + 1) % playImages.length), 5000);
+    return () => clearInterval(playId);
+  }, [playImages.length]);
+
+  // MDD / FASHION SHOW SHUFFLE - every 5 sec
+  useEffect(() => {
+    const mddId = setInterval(() => setMddCurrent((prev) => (prev + 1) % mddImages.length), 5000);
+    return () => clearInterval(mddId);
+  }, [mddImages.length]);
 
   return (
     <main className="bg-white overflow-x-hidden">
@@ -36,7 +61,15 @@ export default function FacilitiesPage() {
 
       {/* BANNER - PARALLAX */}
       <section className="relative h-[340px] md:h-[440px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/bg_2.jpg')] bg-cover bg-center transition-transform duration-[2000ms]" style={{ transform: `scale(${1 + scrollY * 0.0002})` }}></div>
+        <div className="absolute inset-0 transition-transform duration-[2000ms]" style={{ transform: `scale(${1 + scrollY * 0.0002})` }}>
+          {heroImages.map((src, i) => (
+            <div
+              key={src}
+              className={`absolute inset-0 bg-cover bg-center transition-opacity duration-[1000ms] ${i === heroCurrent ? "opacity-100" : "opacity-0"}`}
+              style={{ backgroundImage: `url('${src}')` }}
+            />
+          ))}
+        </div>
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-[#2AB7CA]/20 to-black/70"></div>
         <div className="relative text-center text-white px-4 z-10 animate-fadeUp">
           <p className="text-[10px] md:text-[11px] font-medium tracking-[0.2em] bg-white/20 backdrop-blur inline-block px-4 py-2 rounded-full">HOME › FACILITIES</p>
@@ -55,7 +88,7 @@ export default function FacilitiesPage() {
         </div>
       </section>
 
-      {/* FACILITIES GRID - DYNAMIC */}
+      {/* FACILITIES GRID - TITLES ONLY */}
       <section className="py-14 md:py-20">
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="text-center">
@@ -66,17 +99,33 @@ export default function FacilitiesPage() {
           </div>
 
           <div className="mt-10 md:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6">
-            {facilities.map((f, i) => (
+            {facilities.map((f: any, i: number) => {
+              const isPlay = f.title === "Play Area - Merry-Go-Round";
+              const isMdd = f.title === "Fashion Show & MDD Stage";
+              const shuffleCurrent = isPlay ? playCurrent : isMdd ? mddCurrent : 0;
+              const isShuffle = isPlay || isMdd;
+              return (
               <div key={f.title} className="group bg-white rounded-[20px] border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2 overflow-hidden animate-fadeUp" style={{animationDelay:`${i*0.05}s`}}>
+                {f.imgs && (
+                  <div className="relative w-full h-[170px] overflow-hidden">
+                    {isShuffle ? (
+                      f.imgs.map((src: string, idx: number) => (
+                        <div key={src} className={`absolute inset-0 bg-cover bg-center transition-opacity duration-[1000ms] ${idx === shuffleCurrent ? "opacity-100" : "opacity-0"}`} style={{ backgroundImage: `url('${src}')` }}></div>
+                      ))
+                    ) : (
+                      f.imgs.map((src: string) => (
+                        <div key={src} className="absolute inset-0 bg-cover bg-center transition-transform duration-[800ms] group-hover:scale-105" style={{ backgroundImage: `url('${src}')` }}></div>
+                      ))
+                    )}
+                  </div>
+                )}
                 <div className="p-6 md:p-7 text-center">
-                  <div className={`w-16 h-16 ${f.color} rounded-full flex items-center justify-center mx-auto text-[24px] text-white shadow-sm group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 animate-float`} style={{animationDelay:`${i*0.15}s`}}>{f.icon}</div>
-                  <span className="inline-block mt-4 text-[9px] font-bold bg-[#EAF7F9] border border-[#2AB7CA]/20 text-[#2AB7CA] px-2.5 py-1 rounded-full">{f.tag}</span>
-                  <h3 className="font-bold text-[13px] md:text-[14px] mt-3 leading-tight text-[#111827] group-hover:text-[#2AB7CA] transition-colors">{f.title}</h3>
-                  <p className="text-[11px] text-gray-500 mt-2.5 leading-[1.6]">{f.desc}</p>
+                  <h3 className="font-bold text-[13px] md:text-[14px] leading-tight text-[#111827] group-hover:text-[#2AB7CA] transition-colors">{f.title}</h3>
                 </div>
                 <div className={`h-1 w-full ${f.color} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}></div>
               </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>

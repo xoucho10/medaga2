@@ -127,7 +127,10 @@ export default function ClassesPage() {
     },
   ];
 
+  const heroImages = ["/class1.jpg", "/class2.jpg", "/class3.jpg", "/class4.jpg"];
+
   const [scrollY, setScrollY] = useState(0);
+  const [heroCurrent, setHeroCurrent] = useState(0);
   const [filter, setFilter] = useState("All");
   const [feeView, setFeeView] = useState<"both" | "day" | "boarding">("both");
   const [expanded, setExpanded] = useState<string | null>(null);
@@ -137,6 +140,20 @@ export default function ClassesPage() {
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  // PRELOAD HERO IMAGES - fixes blank first paint
+  useEffect(() => {
+    heroImages.forEach((src) => {
+      const img = new Image();
+      img.src = src;
+    });
+  }, []);
+
+  // HERO ROTATION - every 4 sec
+  useEffect(() => {
+    const heroId = setInterval(() => setHeroCurrent((prev) => (prev + 1) % heroImages.length), 4000);
+    return () => clearInterval(heroId);
+  }, [heroImages.length]);
 
   const filtered = classes.filter((c) => filter === "All" || c.category === filter);
 
@@ -153,7 +170,17 @@ export default function ClassesPage() {
 
       {/* HERO */}
       <section className="relative h-[360px] md:h-[460px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/bg_2.jpg')] bg-cover bg-center transition-transform duration-[2000ms]" style={{ transform: `scale(${1 + scrollY * 0.0002})` }}></div>
+        {/* BASE LAYER - class1.jpg always visible instantly, prevents blank */}
+        <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url('/class1.jpg')`, transform: `scale(${1 + scrollY * 0.0002})` }}></div>
+        <div className="absolute inset-0 transition-transform duration-[2000ms]" style={{ transform: `scale(${1 + scrollY * 0.0002})` }}>
+          {heroImages.map((src, i) => (
+            <div
+              key={src}
+              className={`absolute inset-0 bg-cover bg-center transition-opacity duration-[1000ms] ${i === heroCurrent ? "opacity-100" : "opacity-0"}`}
+              style={{ backgroundImage: `url('${src}')` }}
+            />
+          ))}
+        </div>
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-[#2AB7CA]/20 to-black/70"></div>
         <div className="relative text-center text-white px-4 z-10 animate-fadeUp">
           <p className="text-[10px] md:text-[11px] font-medium tracking-[0.2em] bg-white/20 backdrop-blur inline-block px-4 py-2 rounded-full">CLASSES & FEES - BABY TO P7</p>
