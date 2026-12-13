@@ -23,18 +23,29 @@ export default function AboutPage() {
     },
   ];
 
+  const heroImages = ["/uniform1.jpg", "/uniform2.jpg"];
+
   const [current, setCurrent] = useState(0);
   const [scrolled, setScrolled] = useState(false);
+  const [heroIndex, setHeroIndex] = useState(0);
 
+  // Testimonials auto-slide - 4 seconds
   useEffect(() => {
     const id = setInterval(() => setCurrent((p) => (p + 1) % testimonials.length), 4000);
+    return () => clearInterval(id);
+  }, [testimonials.length]);
+
+  // Hero shuffle - 4 seconds between uniform1 and uniform2
+  useEffect(() => {
+    const id = setInterval(() => setHeroIndex((p) => (p + 1) % heroImages.length), 4000);
+    return () => clearInterval(id);
+  }, [heroImages.length]);
+
+  useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 50);
     window.addEventListener('scroll', onScroll);
-    return () => {
-      clearInterval(id);
-      window.removeEventListener('scroll', onScroll);
-    };
-  }, [testimonials.length]);
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   return (
     <main className="overflow-x-hidden">
@@ -45,9 +56,17 @@ export default function AboutPage() {
         .animate-fadeUp { animation: fadeUp 0.8s ease-out both; }
       `}</style>
 
-      {/* ===== 1. HERO - PARALLAX + COOL EFFECT ===== */}
+      {/* ===== 1. HERO - PARALLAX + 4s SHUFFLE uniform1 / uniform2 ===== */}
       <section className="relative h-[420px] md:h-[540px] overflow-hidden flex items-center justify-center">
-        <div className={`absolute inset-0 bg-[url('/about-hero.jpg')] bg-cover bg-center bg-gray-200 transition-transform duration-[2000ms] ${scrolled ? 'scale-110' : 'scale-100'}`}></div>
+        <div className={`absolute inset-0 transition-transform duration-[2000ms] ${scrolled ? 'scale-110' : 'scale-100'}`}>
+          {heroImages.map((src, i) => (
+            <div
+              key={src}
+              className={`absolute inset-0 bg-cover bg-center bg-gray-200 transition-opacity duration-[1000ms] ${i === heroIndex ? 'opacity-100' : 'opacity-0'}`}
+              style={{ backgroundImage: `url('${src}')` }}
+            ></div>
+          ))}
+        </div>
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/50 to-black/70"></div>
         <div className="relative z-10 text-center text-white px-4 max-w-4xl animate-fadeUp">
           <p className="text-[11px] md:text-[12px] font-medium tracking-widest opacity-80">HOME <span className="mx-2">›</span> ABOUT MEDAG</p>
@@ -57,6 +76,17 @@ export default function AboutPage() {
           <p className="text-[12px] md:text-[15px] mt-4 opacity-90 max-w-xl mx-auto bg-white/10 backdrop-blur px-4 py-2 rounded-full inline-block">
             Kigulu, Iganga District - 3k Boda from Iganga Town
           </p>
+          {/* Hero dots */}
+          <div className="mt-5 flex justify-center gap-2">
+            {heroImages.map((_, i) => (
+              <button
+                key={i}
+                onClick={() => setHeroIndex(i)}
+                className={`h-2 rounded-full transition-all duration-500 ${i === heroIndex ? "w-6 bg-white" : "w-2 bg-white/50"}`}
+                aria-label={`Show hero image ${i + 1}`}
+              />
+            ))}
+          </div>
         </div>
       </section>
 
