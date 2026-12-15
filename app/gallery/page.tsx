@@ -6,38 +6,60 @@ export default function GalleryPage() {
   const categories = ["All", "Nursery", "Primary", "Islam Embraced", "Fashion Show", "Sports", "Boarding", "Transport", "Events"];
 
   const gallery = [
-    { id: 1, cat: "Nursery", title: "Colorful Buildings", sub: "Blue / Green / Yellow / Red blocks", color: "bg-[#2AB7CA]", img: "/gallery/nursery-building.jpg", desc: "Separate gate, kid-size toilets", h: "md:h-[280px]" },
-    { id: 2, cat: "Nursery", title: "Play Area", sub: "Merry-go-round, Swings, Slide, Sand Pit", color: "bg-[#E53935]", img: "/gallery/play-area.jpg", desc: "Supervised, soft ground", h: "md:h-[320px]" },
-    { id: 3, cat: "Nursery", title: "Baby Class Activity", sub: "Phonics & Toilet Training Help", color: "bg-[#2AB7CA]", img: "/gallery/baby-class.jpg", desc: "3 Years - Social skills", h: "md:h-[260px]" },
-    { id: 4, cat: "Nursery", title: "Top Class Graduation", sub: "Graduation Day Celebration", color: "bg-[#1A8FA0]", img: "/gallery/graduation.jpg", desc: "5 Years to P1", h: "md:h-[300px]" },
-    { id: 5, cat: "Primary", title: "Smart Pupils Assembly", sub: "Maroon Sweater Green Skirt / Shorts", color: "bg-[#E53935]", img: "/gallery/assembly.jpg", desc: "Discipline & Smartness", h: "md:h-[320px]" },
-    { id: 6, cat: "Primary", title: "P1-P3 Classroom", sub: "UNEB Competence Based", color: "bg-[#1A8FA0]", img: "/gallery/classroom-p1.jpg", desc: "English Math Science", h: "md:h-[260px]" },
-    { id: 7, cat: "Primary", title: "P4-P5 Lessons", sub: "Computer & Agriculture", color: "bg-[#2AB7CA]", img: "/gallery/computer.jpg", desc: "Practical learning", h: "md:h-[280px]" },
-    { id: 8, cat: "Primary", title: "P7 PLE Candidates", sub: "P7 Day 350k Board 630k Next Year", color: "bg-[#E53935]", img: "/gallery/p7.jpg", desc: "Special coaching", h: "md:h-[300px]" },
-    { id: 9, cat: "Islam Embraced", title: "Hijab Allowed", sub: "White Top Green Skirt Hijab", color: "bg-[#2AB7CA]", img: "/gallery/hijab.jpg", desc: "We embrace Islam as well", h: "md:h-[280px]" },
-    { id: 10, cat: "Islam Embraced", title: "Halal Meals", sub: "Porridge Break + Posho Beans Meat Twice", color: "bg-[#1A8FA0]", img: "/gallery/halal-meals.jpg", desc: "Muslim & Christian together", h: "md:h-[260px]" },
+    // NURSERY — nursery.JPG x 4
+    { id: 1, cat: "Nursery", title: "Colorful Nursery Buildings", sub: "Bright, happy classrooms for our little ones", color: "bg-[#2AB7CA]", img: "/nursery.JPG", desc: "Separate gate, kid-size toilets", h: "md:h-[280px]" },
+    { id: 2, cat: "Nursery", title: "Nursery Play Area", sub: "Merry-go-round, Swings, Slide, Sand Pit", color: "bg-[#E53935]", img: "/nursery.JPG", desc: "Supervised, soft ground", h: "md:h-[320px]" },
+    { id: 3, cat: "Nursery", title: "Baby Class Activity", sub: "Phonics, Songs & Social Skills", color: "bg-[#2AB7CA]", img: "/nursery.JPG", desc: "3 Years - Social skills", h: "md:h-[260px]" },
+    { id: 4, cat: "Nursery", title: "Top Class Graduation", sub: "Graduation Day Celebration", color: "bg-[#1A8FA0]", img: "/nursery.JPG", desc: "5 Years to P1", h: "md:h-[300px]" },
+
+    // PRIMARY — primary.JPG x 4
+    { id: 5, cat: "Primary", title: "Smart Pupils Assembly", sub: "Maroon Sweater Green Skirt / Shorts", color: "bg-[#E53935]", img: "/primary.JPG", desc: "Discipline & Smartness", h: "md:h-[320px]" },
+    { id: 6, cat: "Primary", title: "P1-P3 Classroom", sub: "UNEB Competence Based", color: "bg-[#1A8FA0]", img: "/primary.JPG", desc: "English Math Science", h: "md:h-[260px]" },
+    { id: 7, cat: "Primary", title: "P4-P5 Lessons", sub: "Computer & Agriculture", color: "bg-[#2AB7CA]", img: "/primary.JPG", desc: "Practical learning", h: "md:h-[280px]" },
+    { id: 8, cat: "Primary", title: "P7 PLE Candidates", sub: "Focused Coaching & Revision", color: "bg-[#E53935]", img: "/primary.JPG", desc: "Special coaching", h: "md:h-[300px]" },
+
+    // ISLAM EMBRACED — islam.JPG x 2
+    { id: 9, cat: "Islam Embraced", title: "Hijab Allowed", sub: "White Top Green Skirt Hijab", color: "bg-[#2AB7CA]", img: "/islam.JPG", desc: "We embrace Islam as well", h: "md:h-[280px]" },
+    { id: 10, cat: "Islam Embraced", title: "Halal Meals", sub: "Porridge Break + Balanced Lunch", color: "bg-[#1A8FA0]", img: "/islam.JPG", desc: "Muslim & Christian together", h: "md:h-[260px]" },
+
+    // FASHION SHOW — kept as is
     { id: 11, cat: "Fashion Show", title: "Grey Vests Red Bow Ties", sub: "Ministers & Confidence", color: "bg-[#E53935]", img: "/fashion1.JPG", desc: "Fashion Show Day", h: "md:h-[320px]" },
     { id: 12, cat: "Fashion Show", title: "Traditional Wear", sub: "MDD Music Dance Drama", color: "bg-[#E53935]", img: "/fashion2.JPG", desc: "Culture & Talent", h: "md:h-[300px]" },
-    { id: 13, cat: "Sports", title: "Basketball Brick Court", sub: "Inter-house Sports Day", color: "bg-[#2AB7CA]", img: "/gallery/basketball.jpg", desc: "Brick Paving Court", h: "md:h-[300px]" },
-    { id: 14, cat: "Sports", title: "Football & Athletics", sub: "Field & Sports", color: "bg-[#2AB7CA]", img: "/gallery/football.jpg", desc: "Sports facilities", h: "md:h-[260px]" },
-    { id: 15, cat: "Sports", title: "Football 1", sub: "Football - Inter-house Sports", color: "bg-[#2AB7CA]", img: "/football1.JPG", desc: "Football field", h: "md:h-[300px]" },
-    { id: 16, cat: "Sports", title: "Football 2", sub: "Football - Team & Training", color: "bg-[#E53935]", img: "/football2.JPG", desc: "Football training", h: "md:h-[280px]" },
+
+    // SPORTS (4) — gallery2, gallery1, football3, football4
+    { id: 13, cat: "Sports", title: "Basketball Brick Court", sub: "Inter-house Sports Day", color: "bg-[#2AB7CA]", img: "/gallery2.JPG", desc: "Brick Paving Court", h: "md:h-[300px]" },
+    { id: 14, cat: "Sports", title: "Football & Athletics", sub: "Field & Sports", color: "bg-[#2AB7CA]", img: "/gallery1.JPG", desc: "Sports facilities", h: "md:h-[260px]" },
+    { id: 15, cat: "Sports", title: "Football 3", sub: "Football - Inter-house Sports", color: "bg-[#2AB7CA]", img: "/football3.JPG", desc: "Football field", h: "md:h-[300px]" },
+    { id: 16, cat: "Sports", title: "Football 4", sub: "Football - Team & Training", color: "bg-[#E53935]", img: "/football4.JPG", desc: "Football training", h: "md:h-[280px]" },
+
     { id: 17, cat: "Boarding", title: "Dormitories", sub: "Matron Care - Casual Wear Evening", color: "bg-[#2AB7CA]", img: "/gallery/dorm.jpg", desc: "Boys/Girls separate", h: "md:h-[280px]" },
     { id: 18, cat: "Boarding", title: "Prep & Dining", sub: "Supervised Prep - Balanced Diet", color: "bg-[#1A8FA0]", img: "/gallery/dining.jpg", desc: "Safe compound", h: "md:h-[260px]" },
-    { id: 19, cat: "Transport", title: "School Van", sub: "100k-130k with Matron", color: "bg-[#2AB7CA]", img: "/gallery/van.jpg", desc: "Safe routes", h: "md:h-[280px]" },
-    { id: 20, cat: "Transport", title: "Kigulu Location", sub: "3k Boda from Iganga Town", color: "bg-[#E53935]", img: "/gallery/location.jpg", desc: "Kigulu Iganga District", h: "md:h-[260px]" },
-    { id: 21, cat: "Events", title: "Parents Day", sub: "Parent Meeting", color: "bg-[#E53935]", img: "/gallery/parents-day.jpg", desc: "Community", h: "md:h-[280px]" },
-    { id: 22, cat: "Events", title: "Debate & Quiz", sub: "Inter-school", color: "bg-[#2AB7CA]", img: "/gallery/debate.jpg", desc: "Academics", h: "md:h-[260px]" },
-    { id: 23, cat: "Events", title: "Ramadan & Prayers", sub: "Respect for All Faiths", color: "bg-[#2AB7CA]", img: "/gallery/prayer.jpg", desc: "Inclusive", h: "md:h-[300px]" },
-    { id: 24, cat: "Events", title: "Admission FREE 2026", sub: "Apply Now MTN 0782198528", color: "bg-[#E53935]", img: "/gallery/admission.jpg", desc: "Free admission", h: "md:h-[280px]" },
+    { id: 19, cat: "Transport", title: "School Van", sub: "Safe Transport With Matron", color: "bg-[#2AB7CA]", img: "/gallery/van.jpg", desc: "Safe routes", h: "md:h-[280px]" },
+    { id: 20, cat: "Transport", title: "Kigulu Location", sub: "Kigulu, Iganga District", color: "bg-[#E53935]", img: "/gallery/location.jpg", desc: "Kigulu Iganga District", h: "md:h-[260px]" },
+
+    // EVENTS — mdd1 x2 + mdd2 x2 = 4
+    { id: 21, cat: "Events", title: "MDD Performance", sub: "Music Dance Drama", color: "bg-[#E53935]", img: "/mdd1.JPG", desc: "Culture & Talent", h: "md:h-[280px]" },
+    { id: 22, cat: "Events", title: "MDD Stage Moment", sub: "Confidence On Stage", color: "bg-[#2AB7CA]", img: "/mdd2.JPG", desc: "MDD Celebration", h: "md:h-[260px]" },
+    { id: 23, cat: "Events", title: "MDD & Prayers", sub: "Respect For All Faiths", color: "bg-[#2AB7CA]", img: "/mdd1.JPG", desc: "Inclusive", h: "md:h-[300px]" },
+    { id: 24, cat: "Events", title: "Admission FREE 2027", sub: "Apply Now MTN 0782198528", color: "bg-[#E53935]", img: "/mdd2.JPG", desc: "Free admission", h: "md:h-[280px]" },
   ];
 
   const heroImages = ["/gallery1.JPG", "/gallery2.JPG", "/gallery3.JPG", "/gallery4.JPG"];
+
+  // GALLERY HERO SLOGANS — 5 slogans, shuffle every 5 sec
+  const heroSlogans = [
+    { title: "Our Colorful School", sub: "Where Every Child Learns, Plays & Shines" },
+    { title: "Life At MEDAG Kigulu", sub: "Nursery To P7 — Day & Boarding, Full Of Joy" },
+    { title: "Learning, Faith & Talent In One Place", sub: "From Classrooms To MDD, Sports & Fashion Show" },
+    { title: "Every Photo Tells A MEDAG Story", sub: "Happy Children, Caring Teachers, Proud Parents" },
+    { title: "Come See MEDAG For Yourself", sub: "Free Admission 2027 — Visit Us In Kigulu, Iganga" },
+  ];
 
   const [activeCat, setActiveCat] = useState("All");
   const [lightbox, setLightbox] = useState<any>(null);
   const [scrollY, setScrollY] = useState(0);
   const [heroCurrent, setHeroCurrent] = useState(0);
+  const [heroSloganIndex, setHeroSloganIndex] = useState(0);
 
   useEffect(() => {
     const onScroll = () => setScrollY(window.scrollY);
@@ -53,11 +75,14 @@ export default function GalleryPage() {
     });
   }, []);
 
-  // HERO ROTATION - every 4 sec
+  // HERO ROTATION + SLOGANS - every 5 sec
   useEffect(() => {
-    const heroId = setInterval(() => setHeroCurrent((prev) => (prev + 1) % heroImages.length), 4000);
+    const heroId = setInterval(() => {
+      setHeroCurrent((prev) => (prev + 1) % heroImages.length);
+      setHeroSloganIndex((prev) => (prev + 1) % heroSlogans.length);
+    }, 5000);
     return () => clearInterval(heroId);
-  }, [heroImages.length]);
+  }, [heroImages.length, heroSlogans.length]);
 
   // FILTER + SORT BY CATEGORY - so All page groups Sports together, and Sports filter shows all 4
   const filtered = (activeCat === "All" ? [...gallery] : gallery.filter((g) => g.cat === activeCat))
@@ -86,9 +111,22 @@ export default function GalleryPage() {
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-[#2AB7CA]/20 to-black/70"></div>
         <div className="relative text-center text-white px-4 z-10 animate-fadeUp">
-          <p className="text-[10px] md:text-[11px] font-medium tracking-[0.2em] bg-white/20 backdrop-blur inline-block px-4 py-2 rounded-full">GALLERY - LIFE AT MEDAG</p>
-          <h1 className="text-[34px] md:text-[52px] font-extrabold mt-4 leading-[0.95]">Our Colorful School</h1>
-          <p className="text-[11px] md:text-[13px] mt-3 opacity-80 max-w-2xl mx-auto bg-black/20 backdrop-blur px-4 py-2 rounded-full">Nursery colorful buildings to P7 PLE • Kigulu, Iganga District</p>
+          {/* REMOVED: GALLERY - LIFE AT MEDAG */}
+          {/* REMOVED: Nursery colorful buildings to P7 PLE • Kigulu, Iganga District */}
+          <div key={heroSloganIndex} className="animate-fadeUp">
+            <h1 className="text-[34px] md:text-[52px] font-extrabold mt-4 leading-[0.95]">{heroSlogans[heroSloganIndex].title}</h1>
+            <p className="text-[11px] md:text-[13px] mt-3 opacity-80 max-w-2xl mx-auto bg-black/20 backdrop-blur px-4 py-2 rounded-full">{heroSlogans[heroSloganIndex].sub}</p>
+          </div>
+          <div className="mt-5 flex justify-center gap-2">
+            {heroSlogans.map((_, i) => (
+              <button
+                key={i}
+                onClick={() => setHeroSloganIndex(i)}
+                className={`h-2 rounded-full transition-all duration-500 ${i === heroSloganIndex ? "w-6 bg-white" : "w-2 bg-white/50"}`}
+                aria-label={`Show gallery slogan ${i + 1}`}
+              />
+            ))}
+          </div>
         </div>
       </section>
 
@@ -110,7 +148,7 @@ export default function GalleryPage() {
         <div className="max-w-7xl mx-auto px-4 md:px-6 py-4 grid grid-cols-3 md:grid-cols-4 gap-4 text-center">
           <div><p className="text-[22px] font-bold">{filtered.length}</p><p className="text-[9px] font-medium opacity-60 tracking-widest">PHOTOS</p></div>
           <div><p className="text-[22px] font-bold">{categories.length - 1}</p><p className="text-[9px] font-medium opacity-60 tracking-widest">CATEGORIES</p></div>
-          <div className="hidden md:block"><p className="text-[22px] font-bold">FREE</p><p className="text-[9px] font-medium opacity-60 tracking-widest">ADMISSION 2026</p></div>
+          <div className="hidden md:block"><p className="text-[22px] font-bold">FREE</p><p className="text-[9px] font-medium opacity-60 tracking-widest">ADMISSION 2027</p></div>
           <div><p className="text-[16px] md:text-[18px] font-bold">MTN 0782198528</p><p className="text-[9px] font-medium opacity-60 tracking-widest">KIGULU IGANGA</p></div>
         </div>
       </section>
@@ -151,7 +189,7 @@ export default function GalleryPage() {
               </h2>
               <p className="text-gray-500 text-[12px] mt-2">Nursery to P7 Day & Boarding</p>
             </div>
-            <Link href="/contact" className="inline-flex bg-[#111827] text-white px-5 py-2.5 rounded-full text-[11px] font-medium hover:bg-black transition-colors">Visit Us - 3k Boda Iganga Town</Link>
+            <Link href="/contact" className="inline-flex bg-[#111827] text-white px-5 py-2.5 rounded-full text-[11px] font-medium hover:bg-black transition-colors">Visit Us - Kigulu, Iganga</Link>
           </div>
 
           <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -190,7 +228,7 @@ export default function GalleryPage() {
               <p className="text-[11px] text-gray-500 mt-2">{lightbox.desc} • Kigulu Iganga • MTN 0782198528</p>
               <div className="mt-5 flex gap-2">
                 <button onClick={() => setLightbox(null)} className="bg-[#111827] text-white px-5 py-2.5 rounded-full text-[11px] font-medium">Close</button>
-                <Link href="/apply" className="bg-[#E53935] text-white px-5 py-2.5 rounded-full text-[11px] font-medium">Apply FREE 2026</Link>
+                <Link href="/apply" className="bg-[#E53935] text-white px-5 py-2.5 rounded-full text-[11px] font-medium">Apply FREE 2027</Link>
               </div>
             </div>
           </div>
@@ -202,7 +240,7 @@ export default function GalleryPage() {
         <div className="absolute inset-0 bg-[#111827]/80"></div>
         <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-6 py-12 text-center">
           <h3 className="font-bold text-[22px] md:text-[28px] text-white">More photos coming soon</h3>
-          <p className="text-[11px] text-white/60 mt-2">Kigulu Iganga • Van 100k-130k • 3k Boda Town • Admission FREE 2026</p>
+          <p className="text-[11px] text-white/60 mt-2">Kigulu Iganga • Safe Transport • Admission FREE 2027</p>
           <div className="mt-6 flex justify-center gap-3">
             <Link href="/apply" className="bg-[#E53935] text-white px-6 py-3 rounded-full text-[11px] font-medium hover:scale-105 transition-transform">Apply Now</Link>
             <a href="https://wa.me/256782198528" className="bg-white/10 backdrop-blur border border-white/20 text-white px-6 py-3 rounded-full text-[11px] font-medium hover:bg-white hover:text-black transition-colors">WhatsApp Us</a>

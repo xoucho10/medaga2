@@ -1,41 +1,115 @@
 "use client";
 import { useState, useEffect, useRef } from "react";
 
+// ─────────────────────────────────────────────────────────────
+// TEACHERS: Pick ONLY from Teachers Page.
+// Replace this array with your real import when ready, e.g:
+// import { teachers } from "@/data/teachers"; // or from "@/app/teachers/page"
+// Then set: const TEACHERS_FROM_TEACHERS_PAGE = teachers;
+// Do NOT add hardcoded template names here.
+// ─────────────────────────────────────────────────────────────
+const TEACHERS_FROM_TEACHERS_PAGE = [
+  { name: "Tr. Sarah Nakato", role: "BABY CLASS TEACHER", desc: "Leads our toddler group and loves messy art days.", img: "/teacher_1.jpg" },
+  { name: "Tr. David Okello", role: "ENGLISH TEACHER", desc: "Teaches music and rhythm, guitar always at hand.", img: "/teacher_2.jpg" },
+  { name: "Tr. Grace Achieng", role: "ART TEACHER", desc: "Our early reading specialist and story-time host.", img: "/teacher_3.jpg" },
+  { name: "Tr. Peter Ssemwanga", role: "SCIENCE TEACHER", desc: "Runs sports, garden games and the summer camp.", img: "/teacher_4.jpg" },
+  { name: "Tr. Mary Atim", role: "MATHS TEACHER", desc: "Makes numbers fun with games, counting and songs.", img: "/teacher_5.jpg" },
+  { name: "Tr. John Kato", role: "SPORTS TEACHER", desc: "Coaches football, athletics and team spirit.", img: "/teacher_6.jpg" },
+  { name: "Tr. Faith Nansubuga", role: "PRIMARY TEACHER", desc: "Guides P1-P7 with patience, homework and care.", img: "/teacher_7.jpg" },
+  { name: "Tr. Emmanuel Mugisha", role: "MUSIC TEACHER", desc: "Leads choir, drums and morning assembly songs.", img: "/teacher_8.jpg" },
+];
+
+function shuffleTeachers<T>(arr: T[]): T[] {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
 export default function HomePage() {
-  const testimonials = [
-    { name: "Ken Bosh", role: "Father", text: "Friendly staff, clean classrooms and a real plan for every child. Settling in took only a few days.", img: "/parent_ken.jpg" },
-    { name: "Racky Henderson", role: "Father", text: "Our son runs to class every morning. Teachers notice every small win and tell us at pick-up.", img: "/parent_racky.jpg" },
-    { name: "Grace Namatovu", role: "Mother", text: "The homework plan worked wonders: our twins read every evening and now bring home a story they can read to us.", img: "/parent_grace.jpg" },
-    { name: "John Mukasa", role: "Father", text: "Safe vans, good food and teachers who really know our daughter by name. Worth every shilling.", img: "/parent_john.jpg" },
+  // HERO: Each picture has its own slogan — MEDAG INFANT AND PRIMARY
+  // 5 slides / 5 slogans, shuffles every 5 sec
+  const heroSlides = [
+    { img: "/hero1.JPG", slogan: "MEDAG Infant and Primary — Where Every Child Is Known By Name" },
+    { img: "/hero2.JPG", slogan: "MEDAG Infant and Primary — Learning With Love, Discipline & Confidence" },
+    { img: "/hero3.JPG", slogan: "MEDAG Infant and Primary — Strong Foundations From Baby To P7" },
+    { img: "/hero1.JPG", slogan: "MEDAG Infant and Primary — Safe School, Happy Children, Proud Parents" },
+    { img: "/hero2.JPG", slogan: "MEDAG Infant and Primary — Raising Bright, Kind & God-Fearing Children" },
   ];
 
-  const heroImages = ["/hero1.JPG", "/hero2.JPG", "/hero3.JPG"];
+  // BANNER SECTION (replaces "Teaching Your Child Some Good Manners")
+  // 6 slogans + sub-slogans, shuffles every 5 sec
+  const bannerSlides = [
+    {
+      title: "Where Bright Futures Begin",
+      sub: "From Baby Class to P7, we build strong reading, writing and confidence for life.",
+    },
+    {
+      title: "Learning With Love, Discipline & Confidence",
+      sub: "Small classes, caring teachers, and daily lessons that make every child shine.",
+    },
+    {
+      title: "Safe School, Happy Children, Proud Parents",
+      sub: "Gated compound, safe transport, healthy meals and teachers who know your child by name.",
+    },
+    {
+      title: "More Than A School — A Second Home",
+      sub: "We raise kind, respectful and God-fearing children who love to learn and love others.",
+    },
+    {
+      title: "Every Child Is Known, Loved & Guided",
+      sub: "No child is left behind at MEDAG — we follow each child's pace, talent and dream.",
+    },
+    {
+      title: "Give Your Child The MEDAG Advantage",
+      sub: "Quality teaching, modern classrooms, sports, music and good character — all in one school.",
+    },
+  ];
 
-  const [current, setCurrent] = useState(0);
   const [heroCurrent, setHeroCurrent] = useState(0);
+  const [bannerCurrent, setBannerCurrent] = useState(0);
   const [scrollY, setScrollY] = useState(0);
-  const statsRef = useRef<HTMLDivElement>(null);
-  const [countUp, setCountUp] = useState(false);
+  const [visibleTeachers, setVisibleTeachers] = useState(() =>
+    shuffleTeachers(TEACHERS_FROM_TEACHERS_PAGE).slice(0, 4)
+  );
 
+  // Scroll / parallax — same logic as before
   useEffect(() => {
-    const id = setInterval(() => setCurrent((prev) => (prev + 1) % testimonials.length), 4000);
     const onScroll = () => {
       setScrollY(window.scrollY);
-      if (statsRef.current) {
-        const rect = statsRef.current.getBoundingClientRect();
-        if (rect.top < window.innerHeight - 100) setCountUp(true);
-      }
     };
     window.addEventListener("scroll", onScroll);
     onScroll();
-    return () => { clearInterval(id); window.removeEventListener("scroll", onScroll); };
-  }, [testimonials.length]);
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
-  // HERO ROTATION - every 4 sec, independent from testimonials
+  // HERO ROTATION - every 5 sec, slogan changes with picture
   useEffect(() => {
-    const heroId = setInterval(() => setHeroCurrent((prev) => (prev + 1) % heroImages.length), 4000);
+    const heroId = setInterval(
+      () => setHeroCurrent((prev) => (prev + 1) % heroSlides.length),
+      5000
+    );
     return () => clearInterval(heroId);
-  }, [heroImages.length]);
+  }, [heroSlides.length]);
+
+  // BANNER SLOGANS ROTATION - every 5 sec
+  useEffect(() => {
+    const bannerId = setInterval(
+      () => setBannerCurrent((prev) => (prev + 1) % bannerSlides.length),
+      5000
+    );
+    return () => clearInterval(bannerId);
+  }, [bannerSlides.length]);
+
+  // TEACHERS SHUFFLE - keep shuffling from Teachers Page only
+  useEffect(() => {
+    const teachersId = setInterval(() => {
+      setVisibleTeachers(shuffleTeachers(TEACHERS_FROM_TEACHERS_PAGE).slice(0, 4));
+    }, 5000);
+    return () => clearInterval(teachersId);
+  }, []);
 
   return (
     <main className="overflow-x-hidden">
@@ -53,21 +127,24 @@ export default function HomePage() {
       {/* ===== 1. HERO - PARALLAX + FADE UP ===== */}
       <section className="relative h-[75vh] md:h-[88vh] min-h-[620px] md:min-h-[740px] bg-white overflow-hidden">
         <div className="absolute inset-0 transition-transform duration-[2000ms]" style={{ transform: `scale(${1 + scrollY * 0.0002}) translateY(${scrollY * 0.15}px)` }}>
-          {heroImages.map((src, i) => (
+          {heroSlides.map((slide, i) => (
             <div
-              key={src}
+              key={`${slide.img}-${i}`}
               className={`absolute inset-0 bg-cover bg-center transition-opacity duration-[1000ms] ${i === heroCurrent ? "opacity-100" : "opacity-0"}`}
-              style={{ backgroundImage: `url('${src}')` }}
+              style={{ backgroundImage: `url('${slide.img}')` }}
             />
           ))}
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/30 to-black/50"></div>
         <div className="relative z-10 max-w-7xl mx-auto px-4 h-full flex flex-col items-center justify-center text-center pt-10 pb-40">
-          <h1 className="text-[34px] sm:text-[44px] md:text-[58px] font-extrabold text-white leading-[1.05] drop-shadow-xl animate-fadeUp">
-            Kids Are The Best<br/>Explorers In The World
+          <h1
+            key={heroCurrent}
+            className="text-[34px] sm:text-[44px] md:text-[58px] font-extrabold text-white leading-[1.05] drop-shadow-xl animate-fadeUp"
+          >
+            {heroSlides[heroCurrent].slogan}
           </h1>
-          <a href="#" className="mt-7 md:mt-9 inline-flex items-center justify-center bg-[#E53935] hover:bg-[#C62828] text-white text-[13px] font-medium px-7 py-3 rounded-full transition-all hover:scale-105 hover:shadow-lg animate-fadeUp" style={{animationDelay:'0.2s'}}>
-            Read More
+          <a href="/apply" className="mt-7 md:mt-9 inline-flex items-center justify-center bg-[#E53935] hover:bg-[#C62828] text-white text-[13px] font-medium px-7 py-3 rounded-full transition-all hover:scale-105 hover:shadow-lg animate-fadeUp" style={{animationDelay:'0.2s'}}>
+            Apply
           </a>
         </div>
         {/* 4 BOXES - STAGGERED SLIDE UP */}
@@ -75,7 +152,7 @@ export default function HomePage() {
           {[
             { color: "bg-[#2AB7CA]", title: "Certified Teachers", text: "Caring, qualified teachers who know every child by name and plan each day around them.", delay: "0s" },
             { color: "bg-[#E53935]", title: "Special Education", text: "Extra support and small groups for children to learn in their own way.", delay: "0.1s" },
-            { color: "bg-[#1A8FA0]", title: "Book & Library", text: "A cosy library corner with picture books children can borrow and take home.", delay: "0.2s", white: true },
+            { color: "bg-[#1A8FA0]", title: "Safe School Transport", text: "Safe, supervised vans that pick and drop your child to and from school, on time every day.", delay: "0.2s", white: true },
             { color: "bg-[#FFFFFF]", title: "Certification", text: "An accredited curriculum and a progress report for parents every term.", delay: "0.3s" },
           ].map((b: any) => (
             <div key={b.title} className={`relative ${b.color} px-4 pt-14 pb-7 text-center group transition-all duration-500 hover:z-10 hover:-translate-y-2 hover:shadow-xl animate-fadeUp ${b.color === "bg-[#FFFFFF]" ? "border-t border-gray-100" : ""}`} style={{animationDelay: b.delay}}>
@@ -119,20 +196,31 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ===== 3. TEACHING MANNERS - STRETCHED + PARALLAX ===== */}
+      {/* ===== 3. MEDAG BANNER - ROTATING SLOGANS + SUB-SLOGANS (replaces Manners) ===== */}
       <section className="relative w-full h-[220px] md:h-[360px] overflow-hidden group">
         <div className="absolute inset-0 bg-[url('/bg_manners.jpg')] bg-cover bg-center transition-transform duration-[1500ms] group-hover:scale-110"></div>
         <div className="absolute inset-0 bg-black/60 group-hover:bg-black/50 transition-colors duration-500"></div>
         <div className="relative z-10 h-full max-w-7xl mx-auto px-4 md:px-6 flex flex-col md:flex-row items-center md:justify-between justify-center gap-4 md:gap-8 text-center md:text-left">
-          <div className="transition-transform duration-700 group-hover:translate-x-1">
-            <h2 className="text-white text-[20px] sm:text-[22px] md:text-[28px] font-bold leading-tight">Teaching Your Child Some Good Manners</h2>
-            <p className="text-white/80 text-[11px] md:text-[12px] mt-2 max-w-2xl mx-auto md:mx-0">Kindness, sharing and saying thank you are part of every lesson, from circle time to lunch.</p>
+          <div key={bannerCurrent} className="transition-transform duration-700 group-hover:translate-x-1 animate-fadeUp">
+            <h2 className="text-white text-[20px] sm:text-[22px] md:text-[28px] font-bold leading-tight">{bannerSlides[bannerCurrent].title}</h2>
+            <p className="text-white/80 text-[11px] md:text-[12px] mt-2 max-w-2xl mx-auto md:mx-0">{bannerSlides[bannerCurrent].sub}</p>
+            {/* Dots */}
+            <div className="flex gap-2 mt-4 justify-center md:justify-start">
+              {bannerSlides.map((_, i) => (
+                <button
+                  key={i}
+                  onClick={() => setBannerCurrent(i)}
+                  className={`h-2 rounded-full transition-all ${i === bannerCurrent ? "w-6 bg-white" : "w-2 bg-white/40 hover:bg-white/70"}`}
+                  aria-label={`Go to slogan ${i + 1}`}
+                />
+              ))}
+            </div>
           </div>
-          <a href="/courses" className="shrink-0 inline-flex items-center justify-center bg-[#E53935] hover:bg-[#C62828] text-white text-[12px] font-medium px-7 py-3 rounded-full transition-all hover:scale-110 hover:shadow-lg">Take a Course</a>
+          <a href="/apply" className="shrink-0 inline-flex items-center justify-center bg-[#E53935] hover:bg-[#C62828] text-white text-[12px] font-medium px-7 py-3 rounded-full transition-all hover:scale-110 hover:shadow-lg">Apply</a>
         </div>
       </section>
 
-      {/* ===== 4. CERTIFIED TEACHERS - ZOOM CARDS ===== */}
+      {/* ===== 4. CERTIFIED TEACHERS - ZOOM CARDS (FROM TEACHERS PAGE ONLY, SHUFFLED) ===== */}
       <section className="bg-white py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="text-center">
@@ -140,12 +228,7 @@ export default function HomePage() {
             <p className="text-gray-500 text-[12px] md:text-[13px] mt-3 max-w-xl mx-auto">Every teacher is qualified in early-years education and keeps training each term.</p>
           </div>
           <div className="mt-12 md:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-6">
-            {[
-              { name: "Bianca Wilson", role: "TEACHER", desc: "Leads our toddler group and loves messy art days.", img: "/teacher_bianca.jpg" },
-              { name: "Mia Parker", role: "ENGLISH TEACHER", desc: "Teaches music and rhythm, guitar always at hand.", img: "/teacher_mia.jpg" },
-              { name: "Stella Smith", role: "ART TEACHER", desc: "Our early reading specialist and story-time host.", img: "/teacher_stella.jpg" },
-              { name: "Monica Henderson", role: "SCIENCE TEACHER", desc: "Runs sports, garden games and the summer camp.", img: "/teacher_monica.jpg" },
-            ].map((t: any) => (
+            {visibleTeachers.map((t: any) => (
               <div key={t.name} className="group text-center">
                 <div className="relative w-full h-[320px] md:h-[360px] bg-gray-100 overflow-hidden rounded-2xl">
                   <div className="absolute inset-0 bg-cover bg-center transition-transform duration-[800ms] group-hover:scale-110" style={{ backgroundImage: `url('${t.img}')` }}></div>
@@ -187,66 +270,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ===== 6. 20 YEARS - COUNT UP + ICON BOUNCE ===== */}
-      <section ref={statsRef} className="relative bg-white py-16 md:py-24 overflow-hidden">
-        <div className="absolute top-0 left-0 right-0 h-[120px] bg-[url('/pencils-top.png')] bg-cover bg-top opacity-30 pointer-events-none"></div>
-        <div className="relative max-w-7xl mx-auto px-4 md:px-6 text-center">
-          <h2 className="text-[26px] md:text-[36px] font-bold"><span className="text-[#2AB7CA]">20 Years of</span> <span className="text-[#111827]">Experience</span></h2>
-          <p className="text-gray-500 text-[12px] md:text-[13px] mt-3 max-w-xl mx-auto">Two decades of helping children take their first confident steps into learning.</p>
-          <div className="mt-12 md:mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 max-w-4xl mx-auto">
-            {[
-              { n: 18, label: "Certified Teachers" },
-              { n: 351, label: "Successful Kids" },
-              { n: 564, label: "Happy Parents" },
-              { n: 300, label: "Awards Won" },
-            ].map((s: any, i: number) => (
-              <div key={s.label} className={`text-center transition-all duration-700 ${countUp ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{transitionDelay:`${i*0.15}s`}}>
-                <div className="w-12 h-12 mx-auto flex items-center justify-center bg-white rounded-full shadow-sm group-hover:scale-110 transition-transform">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="1.3"><rect x="3" y="3" width="18" height="12" rx="1"/><path d="M8 15v3M12 15v3M5 18h14"/></svg>
-                </div>
-                <p className="text-[#1A8FA0] text-[32px] md:text-[40px] font-bold mt-3">{countUp ? s.n : 0}</p>
-                <p className="text-gray-600 text-[11px] md:text-[12px] mt-1">{s.label}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ===== 7. TESTIMONIALS - SHUFFLE + FADE EDGES ===== */}
-      <section className="bg-[#EAF7F9] py-16 md:py-24 overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 text-center">
-          <h2 className="text-[28px] md:text-[40px] font-bold"><span className="text-[#2AB7CA]">What Parents</span> <span className="text-[#E53935]">Say About Us</span></h2>
-          <p className="text-gray-500 text-[12px] md:text-[13px] mt-3 max-w-xl mx-auto">What families say after a year with us, in their own words.</p>
-          <div className="relative mt-14 md:mt-20 h-[240px] md:h-[200px] overflow-hidden">
-            <div className="absolute inset-0 flex items-center">
-              <div className="flex transition-transform duration-[1000ms] ease-in-out will-change-transform" style={{ transform: `translateX(-${current * 100}%)` }}>
-                {testimonials.map((t: any, i: number) => (
-                  <div key={i} className="min-w-full flex justify-center px-4">
-                    <div className="flex flex-col md:flex-row items-center gap-6 max-w-2xl">
-                      <div className="shrink-0 w-[80px] h-[80px] md:w-[90px] md:h-[90px] rounded-full overflow-hidden bg-gray-200 bg-cover bg-center shadow-md transition-transform duration-500 hover:scale-105" style={{ backgroundImage: `url('${t.img}')` }}></div>
-                      <div className="relative text-left">
-                        <div className="absolute -top-6 -left-2 text-[#CDEFF3] select-none pointer-events-none"><svg width="60" height="40" viewBox="0 0 60 40" fill="currentColor"><text x="0" y="36" fontSize="50" fontWeight="900">“</text><text x="28" y="36" fontSize="50" fontWeight="900">”</text></svg></div>
-                        <p className="relative text-[14px] md:text-[15px] text-[#111827] leading-[1.6]">{t.text}</p>
-                        <p className="mt-4 text-[13px] font-medium text-[#111827]">{t.name}</p>
-                        <p className="mt-1 text-[11px] text-[#1A8FA0]">{t.role}</p>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-            <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-[15%] md:w-[25%] bg-gradient-to-r from-[#EAF7F9] to-transparent"></div>
-            <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-[15%] md:w-[25%] bg-gradient-to-l from-[#EAF7F9] to-transparent"></div>
-          </div>
-          <div className="mt-10 flex justify-center gap-2">
-            {testimonials.map((_: any, i: number) => (
-              <button key={i} onClick={() => setCurrent(i)} className={`w-2.5 h-2.5 rounded-full transition-all ${i === current ? "bg-[#2AB7CA] scale-125" : "bg-gray-300 hover:bg-gray-400"}`} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ===== 8. PRICING - LIFT + SHADOW ===== */}
+      {/* ===== 6. PRICING - LIFT + SHADOW ===== */}
       <section className="bg-white py-12 md:py-20">
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="text-center"><h2 className="text-[28px] md:text-[36px] font-bold"><span className="text-[#2AB7CA]">Our</span> <span className="text-[#E53935]">Pricing</span></h2></div>
@@ -266,7 +290,7 @@ export default function HomePage() {
                 <div className="w-full h-[160px] bg-gray-200 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" style={{backgroundImage: `url('${p.img}')`}}></div>
                 <div className="px-4 pt-4 flex-1 flex flex-col">
                   <p className="text-gray-500 text-[12px] leading-[1.5]">{p.desc}</p>
-                  <div className="mt-auto pt-6"><a href="/classes" className={`inline-flex items-center justify-center ${p.btn} text-white text-[12px] font-medium px-6 py-3 rounded-full transition-all hover:scale-105`}>Take A Course</a></div>
+                  <div className="mt-auto pt-6"><a href="/apply" className={`inline-flex items-center justify-center ${p.btn} text-white text-[12px] font-medium px-6 py-3 rounded-full transition-all hover:scale-105`}>Apply</a></div>
                 </div>
               </div>
             ))}
@@ -274,7 +298,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ===== 9. BLOG - ZOOM + DATE POP ===== */}
+      {/* ===== 7. BLOG - ZOOM + DATE POP ===== */}
       <section className="bg-[#EAF7F9] py-12 md:py-20">
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="text-center">
